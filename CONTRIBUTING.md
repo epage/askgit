@@ -1,4 +1,4 @@
-# Contributing to gitrun
+# Contributing to askgit
 
 Thanks for wanting to contribute! There are many ways to contribute and we
 appreciate any level you're willing to do.
@@ -82,6 +82,6 @@ When we're ready to release, a project owner should do the following
 2. Determine what the next version is, according to semver
 3. Run [`cargo release -x <level>`](https://github.com/crate-ci/cargo-release)
 
-[issues]: https://github.com/gitext-rs/gitrun/issues
-[new issue]: https://github.com/gitext-rs/gitrun/issues/new
-[all issues]: https://github.com/gitext-rs/gitrun/issues?utf8=%E2%9C%93&q=is%3Aissue
+[issues]: https://github.com/gitext-rs/askgit/issues
+[new issue]: https://github.com/gitext-rs/askgit/issues/new
+[all issues]: https://github.com/gitext-rs/askgit/issues?utf8=%E2%9C%93&q=is%3Aissue

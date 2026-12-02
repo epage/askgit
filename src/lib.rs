@@ -1,4 +1,4 @@
-//! > Get running fast with gitrun
+//! > Have `git` do everything
 
 #![cfg_attr(docsrs, feature(doc_cfg))]
 #![warn(clippy::print_stderr)]

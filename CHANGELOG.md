@@ -8,4 +8,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [Unreleased] - ReleaseDate
 
 <!-- next-url -->
-[Unreleased]: https://github.com/gitext-rs/gitrun/compare/ee5757b48facf54471eaef17bd18bef1c1f3d9a7...HEAD
+[Unreleased]: https://github.com/gitext-rs/askgit/compare/ee5757b48facf54471eaef17bd18bef1c1f3d9a7...HEAD
