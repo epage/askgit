@@ -2,7 +2,7 @@
 resolver = "2"
 
 [workspace.package]
-repository = "https://github.com/gitext-rs/gitrun"
+repository = "https://github.com/gitext-rs/askgit"
 license = "MIT OR Apache-2.0"
 edition = "2024"
 rust-version = "1.85.0"  # MSRV
@@ -114,9 +114,9 @@ lto = true
 # debug = "line-tables-only"  # requires Cargo 1.71
 
 [package]
-name = "gitrun"
+name = "askgit"
 version = "0.0.1"
-description = "Get running fast with gitrun"
+description = "Have `git` do everything"
 categories = ["development-tools"]
 keywords = ["git", "command", "cli", "wrapper", "shell"]
 repository.workspace = true
