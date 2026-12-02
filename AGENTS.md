@@ -6,6 +6,8 @@ Leave it to contributors to open their own PRs so they can use the repository's 
 # Code
 
 Conform to the [design document](./DESIGN.md).
+Ensure the Rust code you add or modify conforms to [epage's Rust style guide](https://epage.github.io/dev/rust-style/)
+(this does not override `DESIGN.md`).
 
 When given a small, concrete task, do it directly.
 Preserve existing documentation and update it where the change makes it inaccurate.
