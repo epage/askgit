@@ -2,7 +2,7 @@
 resolver = "2"
 
 [workspace.package]
-repository = "REPOSITORY"
+repository = "https://github.com/gitext-rs/gitrun"
 license = "MIT OR Apache-2.0"
 edition = "2021"
 rust-version = "1.65.0"  # MSRV
@@ -114,11 +114,11 @@ lto = true
 # debug = "line-tables-only"  # requires Cargo 1.71
 
 [package]
-name = "PROJECT"
+name = "gitrun"
 version = "0.0.1"
-description = "DESCRIPTION"
-categories = []
-keywords = []
+description = "Get running fast with gitrun"
+categories = ["development-tools"]
+keywords = ["git", "command", "cli", "wrapper", "shell"]
 repository.workspace = true
 license.workspace = true
 edition.workspace = true
