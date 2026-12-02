@@ -1,10 +1,10 @@
-# PROJECT
+# gitrun
 
-> DESCRIPTION
+> Get running fast with gitrun
 
 [![Documentation](https://img.shields.io/badge/docs-main-blue.svg)][Documentation]
-![License](https://img.shields.io/crates/l/PROJECT.svg)
-[![Crates Status](https://img.shields.io/crates/v/PROJECT.svg)][Crates.io]
+![License](https://img.shields.io/crates/l/gitrun.svg)
+[![Crates Status](https://img.shields.io/crates/v/gitrun.svg)][Crates.io]
 
 ## License
 
@@ -22,5 +22,5 @@ submitted for inclusion in the work by you, as defined in the Apache-2.0
 license, shall be dual-licensed as above, without any additional terms or
 conditions.
 
-[Crates.io]: https://crates.io/crates/PROJECT
-[Documentation]: https://docs.rs/PROJECT
+[Crates.io]: https://crates.io/crates/gitrun
+[Documentation]: https://docs.rs/gitrun

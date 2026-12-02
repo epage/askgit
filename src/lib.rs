@@ -1,9 +1,8 @@
-//! > DESCRIPTION
+//! > Get running fast with gitrun
 
 #![cfg_attr(docsrs, feature(doc_cfg))]
 #![warn(clippy::print_stderr)]
 #![warn(clippy::print_stdout)]
-#![allow(non_snake_case)] // TODO: Delete me
 
 #[doc = include_str!("../README.md")]
 #[cfg(doctest)]
