@@ -140,9 +140,11 @@ pre-release-replacements = [
 
 [features]
 default = []
-unstable-todo = []
+unstable-todo = ["dep:bitflags", "dep:bstr"]
 
 [dependencies]
+bitflags = { version = "2.1", optional = true }
+bstr = { version = "1", default-features = false, features = ["std"], optional = true }
 
 [lints]
 workspace = true
