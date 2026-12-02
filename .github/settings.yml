@@ -1,7 +1,7 @@
 # These settings are synced to GitHub by https://probot.github.io/apps/settings/
 
 repository:
-  description: "DESCRIPTION"
+  description: "Get running fast with gitrun"
   homepage: "https://docs.rs/gitrun"
   topics: ""
   has_issues: true
