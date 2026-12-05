@@ -76,8 +76,6 @@ mod blob;
 #[cfg(feature = "unstable-todo")]
 mod branch;
 #[cfg(feature = "unstable-todo")]
-mod buf;
-#[cfg(feature = "unstable-todo")]
 pub mod build;
 #[cfg(feature = "unstable-todo")]
 pub mod cert;
@@ -195,8 +193,6 @@ pub use crate::blob::BlobWriter;
 pub use crate::branch::Branch;
 #[cfg(feature = "unstable-todo")]
 pub use crate::branch::Branches;
-#[cfg(feature = "unstable-todo")]
-pub use crate::buf::Buf;
 #[cfg(feature = "unstable-todo")]
 pub use crate::cherrypick::CherrypickOptions;
 #[cfg(feature = "unstable-todo")]

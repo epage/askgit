@@ -40,7 +40,11 @@ impl<'cb> PackBuilder<'cb> {
     /// Write the contents of the packfile to an in-memory buffer. The contents
     /// of the buffer will become a valid packfile, even though there will be
     /// no attached index.
-    pub fn write_buf(&mut self, buf: &mut crate::Buf) -> Result<(), Error> {
+    #[allow(
+        clippy::ptr_arg,
+        reason = "the packfile output buffer must be growable"
+    )]
+    pub fn write_buf(&mut self, buf: &mut Vec<u8>) -> Result<(), Error> {
         todo!()
     }
 
