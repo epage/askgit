@@ -101,8 +101,8 @@ impl Patch {
         todo!()
     }
 
-    /// Get the Patch text as a Buf.
-    pub fn to_buf(&mut self) -> Result<crate::Buf, Error> {
+    /// Get the Patch text as a byte string.
+    pub fn to_buf(&mut self) -> Result<crate::BString, Error> {
         todo!()
     }
 }

@@ -233,7 +233,7 @@ pub struct StatusEntry {
 
 impl StatusEntry {
     /// Access the bytes for this entry's corresponding pathname
-    pub fn path_bytes(&self) -> &[u8] {
+    pub fn path_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

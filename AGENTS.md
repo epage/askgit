@@ -24,3 +24,4 @@ suggest any adjustments needed to bring the commit structure in line with
 When being corrected,
 if there are any meaningful improvements that could be made to this or any of the linked documents that could avoid that class of correction,
 please suggest them.
+Treat a follow-up request that reverses a decision or fixes an omission in your previous work as a correction, even when phrased as a direct task.

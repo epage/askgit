@@ -138,7 +138,7 @@ impl BlameHunk {
     /// paragraph of the message with whitespace trimmed and squashed.
     ///
     /// `None` may be returned if an error occurs
-    pub fn summary_bytes(&self) -> Option<&[u8]> {
+    pub fn summary_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 }

@@ -38,8 +38,8 @@ impl Signature {
         todo!()
     }
 
-    /// Gets the name on the signature as a byte slice.
-    pub fn name_bytes(&self) -> &[u8] {
+    /// Gets the name on the signature as a byte string.
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -48,8 +48,8 @@ impl Signature {
         todo!()
     }
 
-    /// Gets the email on the signature as a byte slice.
-    pub fn email_bytes(&self) -> &[u8] {
+    /// Gets the email on the signature as a byte string.
+    pub fn email_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

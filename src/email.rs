@@ -4,15 +4,15 @@ pub struct Email {
 }
 
 impl Email {
-    /// Returns a byte slice with stored e-mail patch in. `Email` could be
+    /// Returns the stored e-mail patch as a byte string. `Email` could be
     /// created by one of the `from_*` functions.
-    pub fn as_slice(&self) -> &[u8] {
+    pub fn as_slice(&self) -> &crate::BStr {
         todo!()
     }
 
     /// Create a diff for a commit in mbox format for sending via email.
     #[allow(clippy::too_many_arguments, reason = "mirror the git2 API")]
-    pub fn from_diff<T: AsRef<[u8]>>(
+    pub fn from_diff<T: AsRef<crate::BStr>>(
         diff: &crate::Diff,
         patch_idx: usize,
         patch_count: usize,
@@ -83,7 +83,7 @@ impl EmailCreateOptions {
     /// then only the patch numbers will be shown in the prefix.
     /// If the `subject_prefix` is empty and patch numbers are not being shown,
     /// the prefix will be omitted entirely.
-    pub fn subject_prefix<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn subject_prefix<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 

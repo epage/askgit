@@ -31,7 +31,7 @@ impl AnnotatedCommit {
     }
 
     /// Get the refname that the given `git_annotated_commit` refers to.
-    pub fn refname_bytes(&self) -> &[u8] {
+    pub fn refname_bytes(&self) -> &crate::BStr {
         todo!()
     }
 }
@@ -152,19 +152,19 @@ impl MergeFileOptions {
 
     /// Label for the ancestor file side of the conflict which will be prepended
     /// to labels in diff3-format merge files.
-    pub fn ancestor_label<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn ancestor_label<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 
     /// Label for our file side of the conflict which will be prepended to labels
     /// in merge files.
-    pub fn our_label<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn our_label<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 
     /// Label for their file side of the conflict which will be prepended to labels
     /// in merge files.
-    pub fn their_label<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn their_label<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 
@@ -249,8 +249,8 @@ impl MergeFileResult {
         todo!()
     }
 
-    /// Gets the path as a byte slice.
-    pub fn path_bytes(&self) -> Option<&[u8]> {
+    /// Gets the path as a byte string.
+    pub fn path_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 

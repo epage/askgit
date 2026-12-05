@@ -79,7 +79,7 @@ impl Tree {
     /// Lookup a tree entry by its filename, specified as bytes.
     ///
     /// This allows for non-UTF-8 filenames.
-    pub fn get_name_bytes(&self, filename: &[u8]) -> Option<TreeEntry> {
+    pub fn get_name_bytes(&self, filename: &crate::BStr) -> Option<TreeEntry> {
         todo!()
     }
 
@@ -129,7 +129,7 @@ impl TreeEntry {
     }
 
     /// Get the filename of a tree entry
-    pub fn name_bytes(&self) -> &[u8] {
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

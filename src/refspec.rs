@@ -21,7 +21,7 @@ impl Refspec {
     }
 
     /// Get the destination specifier, in bytes.
-    pub fn dst_bytes(&self) -> &[u8] {
+    pub fn dst_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -36,7 +36,7 @@ impl Refspec {
     }
 
     /// Get the source specifier, in bytes.
-    pub fn src_bytes(&self) -> &[u8] {
+    pub fn src_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -56,17 +56,17 @@ impl Refspec {
     }
 
     /// Get the refspec's string as a byte array
-    pub fn bytes(&self) -> &[u8] {
+    pub fn bytes(&self) -> &crate::BStr {
         todo!()
     }
 
     /// Transform a reference to its target following the refspec's rules
-    pub fn transform(&self, name: &str) -> Result<crate::Buf, Error> {
+    pub fn transform(&self, name: &str) -> Result<crate::BString, Error> {
         todo!()
     }
 
     /// Transform a target reference to its source reference following the refspec's rules
-    pub fn rtransform(&self, name: &str) -> Result<crate::Buf, Error> {
+    pub fn rtransform(&self, name: &str) -> Result<crate::BString, Error> {
         todo!()
     }
 }

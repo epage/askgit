@@ -107,7 +107,7 @@ impl PathspecMatchList {
     ///
     /// If this list was generated from a diff, then the return value will
     /// always be `None`.
-    pub fn entry(&self, i: usize) -> Option<&[u8]> {
+    pub fn entry(&self, i: usize) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -130,7 +130,7 @@ impl PathspecMatchList {
     }
 
     /// Get an original pathspec string that had no matches.
-    pub fn failed_entry(&self, i: usize) -> Option<&[u8]> {
+    pub fn failed_entry(&self, i: usize) -> Option<&crate::BStr> {
         todo!()
     }
 }
@@ -141,9 +141,9 @@ pub struct PathspecEntries<'list> {
 }
 
 impl<'list> Iterator for PathspecEntries<'list> {
-    type Item = &'list [u8];
+    type Item = &'list crate::BStr;
 
-    fn next(&mut self) -> Option<&'list [u8]> {
+    fn next(&mut self) -> Option<&'list crate::BStr> {
         todo!()
     }
 
@@ -153,7 +153,7 @@ impl<'list> Iterator for PathspecEntries<'list> {
 }
 
 impl<'list> DoubleEndedIterator for PathspecEntries<'list> {
-    fn next_back(&mut self) -> Option<&'list [u8]> {
+    fn next_back(&mut self) -> Option<&'list crate::BStr> {
         todo!()
     }
 }
@@ -195,9 +195,9 @@ pub struct PathspecFailedEntries<'list> {
 }
 
 impl<'list> Iterator for PathspecFailedEntries<'list> {
-    type Item = &'list [u8];
+    type Item = &'list crate::BStr;
 
-    fn next(&mut self) -> Option<&'list [u8]> {
+    fn next(&mut self) -> Option<&'list crate::BStr> {
         todo!()
     }
 
@@ -207,7 +207,7 @@ impl<'list> Iterator for PathspecFailedEntries<'list> {
 }
 
 impl<'list> DoubleEndedIterator for PathspecFailedEntries<'list> {
-    fn next_back(&mut self) -> Option<&'list [u8]> {
+    fn next_back(&mut self) -> Option<&'list crate::BStr> {
         todo!()
     }
 }

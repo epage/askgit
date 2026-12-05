@@ -12,7 +12,7 @@ pub enum AttrValue<'string> {
     /// The attribute is set to a [valid UTF-8 string](prim@str).
     String(&'string str),
     /// The attribute is set to a string that might not be [valid UTF-8](prim@str).
-    Bytes(&'string [u8]),
+    Bytes(&'string crate::BStr),
     /// The attribute is not specified.
     Unspecified,
 }
@@ -28,17 +28,17 @@ impl<'string> AttrValue<'string> {
     }
 
     /// Returns the state of an attribute by inspecting its [value](crate::Repository::get_attr_bytes)
-    /// by a [byte](u8) [slice].
+    /// by a [byte string](crate::BStr).
     ///
     /// This function will perform UTF-8 validation when the attribute is set to a string, returns
     /// [`AttrValue::String`] if it's valid UTF-8 and [`AttrValue::Bytes`] otherwise.
-    pub fn from_bytes(value: Option<&'string [u8]>) -> Self {
+    pub fn from_bytes(value: Option<&'string crate::BStr>) -> Self {
         todo!()
     }
 
     /// Returns the state of an attribute just like [`AttrValue::from_bytes`], but skips UTF-8
     /// validation and always returns [`AttrValue::Bytes`] when it's set to a string.
-    pub fn always_bytes(value: Option<&'string [u8]>) -> Self {
+    pub fn always_bytes(value: Option<&'string crate::BStr>) -> Self {
         todo!()
     }
 }

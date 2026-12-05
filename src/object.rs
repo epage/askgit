@@ -60,7 +60,7 @@ impl Object {
     /// iteratively extends to a longer string if that length is ambiguous. The
     /// result will be unambiguous (at least until new objects are added to the
     /// repository).
-    pub fn short_id(&self) -> Result<crate::Buf, Error> {
+    pub fn short_id(&self) -> Result<crate::BString, Error> {
         todo!()
     }
 
