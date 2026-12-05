@@ -381,7 +381,7 @@ pub struct IndexConflict {
 /// Used by `Index::{add_all,remove_all,update_all}`.  The first argument is the
 /// path, and the second is the pathspec that matched it.  Return 0 to confirm
 /// the operation on the item, > 0 to skip the item, and < 0 to abort the scan.
-pub type IndexMatchedPath<'a> = dyn FnMut(&Path, &[u8]) -> i32 + 'a;
+pub type IndexMatchedPath<'a> = dyn FnMut(&Path, &crate::BStr) -> i32 + 'a;
 
 /// A structure to represent an entry or a file inside of an index.
 ///
@@ -401,7 +401,7 @@ pub struct IndexEntry {
     pub flags: u16,
     pub flags_extended: u16,
 
-    /// The path of this index entry as a byte vector. Regardless of the
+    /// The path of this index entry as a byte string. Regardless of the
     /// current platform, the directory separator is an ASCII forward slash
     /// (`0x2F`). There are no terminating or internal NUL characters, and no
     /// trailing slashes. Most of the time, paths will be valid utf-8 — but
@@ -412,8 +412,8 @@ pub struct IndexEntry {
     /// [git-index-docs]: https://github.com/git/git/blob/a08a83db2bf27f015bec9a435f6d73e223c21c5e/Documentation/technical/index-format.txt#L107-L124
     ///
     /// You can turn this value into a `std::ffi::CString` with
-    /// `CString::new(&entry.path[..]).unwrap()`. To turn a reference into a
+    /// `CString::new(entry.path.as_slice()).unwrap()`. To turn a reference into a
     /// `&std::path::Path`, see the `bytes2path()` function in the private,
     /// internal `util` module in this crate’s source code.
-    pub path: Vec<u8>,
+    pub path: crate::BString,
 }

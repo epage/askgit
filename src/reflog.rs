@@ -84,7 +84,7 @@ impl ReflogEntry {
     }
 
     /// Get the log message as a byte array.
-    pub fn message_bytes(&self) -> Option<&[u8]> {
+    pub fn message_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 }

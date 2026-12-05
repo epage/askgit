@@ -3,7 +3,7 @@ use crate::Error;
 /// Clean up a message, removing extraneous whitespace, and ensure that the
 /// message ends with a newline. If `comment_char` is `Some`, also remove comment
 /// lines starting with that character.
-pub fn message_prettify<T: AsRef<[u8]>>(
+pub fn message_prettify<T: AsRef<crate::BStr>>(
     message: T,
     comment_char: Option<u8>,
 ) -> Result<String, Error> {
@@ -25,7 +25,9 @@ pub fn message_trailers_strs(message: &str) -> Result<MessageTrailersStrs, Error
 /// Use this function when the message might not be UTF-8-encoded,
 /// or if you want to handle the returned trailer key–value pairs
 /// as bytes.
-pub fn message_trailers_bytes<S: AsRef<[u8]>>(message: S) -> Result<MessageTrailersBytes, Error> {
+pub fn message_trailers_bytes<S: AsRef<crate::BStr>>(
+    message: S,
+) -> Result<MessageTrailersBytes, Error> {
     todo!()
 }
 
@@ -111,7 +113,7 @@ pub struct MessageTrailersBytesIterator<'a> {
 }
 
 impl<'pair> Iterator for MessageTrailersBytesIterator<'pair> {
-    type Item = (&'pair [u8], &'pair [u8]);
+    type Item = (&'pair crate::BStr, &'pair crate::BStr);
 
     fn next(&mut self) -> Option<Self::Item> {
         todo!()

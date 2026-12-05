@@ -155,7 +155,7 @@ impl Reference {
     }
 
     /// Get the full name of a reference.
-    pub fn name_bytes(&self) -> &[u8] {
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -168,7 +168,7 @@ impl Reference {
     }
 
     /// Get the full shorthand of a reference.
-    pub fn shorthand_bytes(&self) -> &[u8] {
+    pub fn shorthand_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -198,7 +198,7 @@ impl Reference {
     /// Get full name to the reference pointed to by a symbolic reference.
     ///
     /// Only available if the reference is symbolic.
-    pub fn symbolic_target_bytes(&self) -> Option<&[u8]> {
+    pub fn symbolic_target_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 

@@ -32,7 +32,7 @@ impl Tag {
     /// Get the message of a tag
     ///
     /// Returns None if there is no message
-    pub fn message_bytes(&self) -> Option<&[u8]> {
+    pub fn message_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -42,7 +42,7 @@ impl Tag {
     }
 
     /// Get the name of a tag
-    pub fn name_bytes(&self) -> &[u8] {
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

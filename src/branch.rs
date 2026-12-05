@@ -60,7 +60,7 @@ impl Branch {
     }
 
     /// Return the name of the given local or remote branch.
-    pub fn name_bytes(&self) -> Result<&[u8], Error> {
+    pub fn name_bytes(&self) -> Result<&crate::BStr, Error> {
         todo!()
     }
 

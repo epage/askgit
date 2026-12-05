@@ -21,7 +21,7 @@ impl Note {
     }
 
     /// Get the note message, in bytes.
-    pub fn message_bytes(&self) -> &[u8] {
+    pub fn message_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

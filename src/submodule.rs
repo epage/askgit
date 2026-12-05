@@ -20,7 +20,7 @@ impl Submodule {
     /// Get the branch for the submodule.
     ///
     /// Returns `None` if the branch is not yet available.
-    pub fn branch_bytes(&self) -> Option<&[u8]> {
+    pub fn branch_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -46,7 +46,7 @@ impl Submodule {
     /// Returns `None` if the URL isn't present
     // TODO: delete this method and fix the signature of `url_bytes` on next
     // major version bump
-    pub fn opt_url_bytes(&self) -> Option<&[u8]> {
+    pub fn opt_url_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -56,7 +56,7 @@ impl Submodule {
     }
 
     /// Get the name for the submodule.
-    pub fn name_bytes(&self) -> &[u8] {
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

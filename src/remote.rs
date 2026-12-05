@@ -25,7 +25,7 @@ impl Remote {
     /// when you have a URL instead of a remote's name.
     /// Contrasted with an anonymous remote, a detached remote will not
     /// consider any repo configuration values.
-    pub fn create_detached<S: Into<Vec<u8>>>(url: S) -> Result<Self, Error> {
+    pub fn create_detached<S: Into<crate::BString>>(url: S) -> Result<Self, Error> {
         todo!()
     }
 
@@ -39,7 +39,7 @@ impl Remote {
     /// Get the remote's name, in bytes.
     ///
     /// Returns `None` if this remote has not yet been named
-    pub fn name_bytes(&self) -> Option<&[u8]> {
+    pub fn name_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -49,7 +49,7 @@ impl Remote {
     }
 
     /// Get the remote's URL as a byte array.
-    pub fn url_bytes(&self) -> &[u8] {
+    pub fn url_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -63,7 +63,7 @@ impl Remote {
     /// Get the remote's pushurl as a byte array.
     ///
     /// Returns `None` if no special url for pushing is set.
-    pub fn pushurl_bytes(&self) -> Option<&[u8]> {
+    pub fn pushurl_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -73,7 +73,7 @@ impl Remote {
     /// remote repository. This default branch is available as soon as the
     /// connection to the remote is initiated and it remains available after
     /// disconnecting.
-    pub fn default_branch(&self) -> Result<crate::Buf, Error> {
+    pub fn default_branch(&self) -> Result<crate::BString, Error> {
         todo!()
     }
 
@@ -441,7 +441,7 @@ impl<'connection, 'cb> RemoteConnection<'connection, 'cb> {
     ///
     /// This default branch is available as soon as the connection to the remote
     /// is initiated and it remains available after disconnecting.
-    pub fn default_branch(&self) -> Result<crate::Buf, Error> {
+    pub fn default_branch(&self) -> Result<crate::BString, Error> {
         todo!()
     }
 

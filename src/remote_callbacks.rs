@@ -59,7 +59,7 @@ impl<'a> RemoteCallbacks<'a> {
     /// (this is the 'counting objects' output).
     pub fn sideband_progress<F>(&mut self, cb: F) -> &mut Self
     where
-        F: FnMut(&[u8]) -> bool + 'a,
+        F: FnMut(&crate::BStr) -> bool + 'a,
     {
         todo!()
     }
@@ -150,7 +150,7 @@ pub type Credentials<'a> =
 /// Callback for receiving messages delivered by the transport.
 ///
 /// The return value indicates whether the network operation should continue.
-pub type TransportMessage<'a> = dyn FnMut(&[u8]) -> bool + 'a;
+pub type TransportMessage<'a> = dyn FnMut(&crate::BStr) -> bool + 'a;
 
 /// Callback for whenever a reference is updated locally.
 pub type UpdateTips<'a> = dyn FnMut(&str, Oid, Oid) -> bool + 'a;

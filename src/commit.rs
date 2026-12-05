@@ -36,11 +36,11 @@ impl Commit {
         todo!()
     }
 
-    /// Get the full message of a commit as a byte slice.
+    /// Get the full message of a commit as a byte string.
     ///
     /// The returned message will be slightly prettified by removing any
     /// potential leading newlines.
-    pub fn message_bytes(&self) -> &[u8] {
+    pub fn message_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -58,7 +58,7 @@ impl Commit {
     }
 
     /// Get the full raw message of a commit.
-    pub fn message_raw_bytes(&self) -> &[u8] {
+    pub fn message_raw_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -68,12 +68,15 @@ impl Commit {
     }
 
     /// Get an arbitrary header field.
-    pub fn header_field_bytes<T: AsRef<[u8]>>(&self, field: T) -> Result<crate::Buf, Error> {
+    pub fn header_field_bytes<T: AsRef<crate::BStr>>(
+        &self,
+        field: T,
+    ) -> Result<crate::BString, Error> {
         todo!()
     }
 
     /// Get the full raw text of the commit header.
-    pub fn raw_header_bytes(&self) -> &[u8] {
+    pub fn raw_header_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -93,7 +96,7 @@ impl Commit {
     /// paragraph of the message with whitespace trimmed and squashed.
     ///
     /// `None` may be returned if an error occurs
-    pub fn summary_bytes(&self) -> Option<&[u8]> {
+    pub fn summary_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -115,7 +118,7 @@ impl Commit {
     /// are trimmed.
     ///
     /// `None` may be returned if an error occurs.
-    pub fn body_bytes(&self) -> Option<&[u8]> {
+    pub fn body_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 

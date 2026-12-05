@@ -92,7 +92,7 @@ impl Diff {
     /// two trees, however there may be subtle differences. For example,
     /// a patch file likely contains abbreviated object IDs, so the
     /// object IDs parsed by this function will also be abbreviated.
-    pub fn from_buffer(buffer: &[u8], format: crate::ObjectFormat) -> Result<Self, Error> {
+    pub fn from_buffer(buffer: &crate::BStr, format: crate::ObjectFormat) -> Result<Self, Error> {
         todo!()
     }
 }
@@ -161,7 +161,7 @@ impl DiffFile {
 
     /// Returns the path, in bytes, of the entry relative to the working
     /// directory of the repository.
-    pub fn path_bytes(&self) -> Option<&[u8]> {
+    pub fn path_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -424,14 +424,14 @@ impl DiffOptions {
     /// The virtual "directory" to prefix old file names with in hunk headers.
     ///
     /// The default value for this is "a".
-    pub fn old_prefix<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn old_prefix<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 
     /// The virtual "directory" to prefix new file names with in hunk headers.
     ///
     /// The default value for this is "b".
-    pub fn new_prefix<T: AsRef<[u8]>>(&mut self, t: T) -> &mut Self {
+    pub fn new_prefix<T: AsRef<crate::BStr>>(&mut self, t: T) -> &mut Self {
         todo!()
     }
 
@@ -656,7 +656,7 @@ impl DiffLine {
     }
 
     /// Content of this line as bytes.
-    pub fn content(&self) -> &[u8] {
+    pub fn content(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -709,7 +709,7 @@ impl DiffHunk {
     }
 
     /// Header text
-    pub fn header(&self) -> &[u8] {
+    pub fn header(&self) -> &crate::BStr {
         todo!()
     }
 }
@@ -736,12 +736,12 @@ impl DiffStats {
         todo!()
     }
 
-    /// Print diff statistics to a Buf
+    /// Print diff statistics to a byte string
     pub fn to_buf(
         &self,
         format: crate::DiffStatsFormat,
         width: usize,
-    ) -> Result<crate::Buf, Error> {
+    ) -> Result<crate::BString, Error> {
         todo!()
     }
 }

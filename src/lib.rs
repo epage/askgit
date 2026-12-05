@@ -452,6 +452,8 @@ pub use crate::worktree::WorktreeLockStatus;
 #[cfg(feature = "unstable-todo")]
 pub use crate::worktree::WorktreePruneOptions;
 #[cfg(feature = "unstable-todo")]
+pub use bstr::BStr;
+#[cfg(feature = "unstable-todo")]
 pub use bstr::BString;
 
 #[cfg(feature = "unstable-todo")]

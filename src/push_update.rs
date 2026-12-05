@@ -4,8 +4,8 @@ pub struct PushUpdate {
 }
 
 impl PushUpdate {
-    /// Returns the source name of the reference as a byte slice.
-    pub fn src_refname_bytes(&self) -> &[u8] {
+    /// Returns the source name of the reference as a byte string.
+    pub fn src_refname_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -14,8 +14,8 @@ impl PushUpdate {
         todo!()
     }
 
-    /// Returns the name of the reference to update on the server as a byte slice.
-    pub fn dst_refname_bytes(&self) -> &[u8] {
+    /// Returns the name of the reference to update on the server as a byte string.
+    pub fn dst_refname_bytes(&self) -> &crate::BStr {
         todo!()
     }
 

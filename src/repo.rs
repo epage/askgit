@@ -2,7 +2,6 @@ use crate::AnnotatedCommit;
 use crate::BString;
 use crate::Blob;
 use crate::Branch;
-use crate::Buf;
 use crate::Commit;
 use crate::Diff;
 use crate::DiffOptions;
@@ -260,7 +259,7 @@ impl Repository {
     /// Get the currently active namespace for this repository as a byte array.
     ///
     /// If there is no namespace, `None` is returned.
-    pub fn namespace_bytes(&self) -> Option<&[u8]> {
+    pub fn namespace_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 
@@ -270,7 +269,7 @@ impl Repository {
     }
 
     /// Set the active namespace for this repository as a byte array.
-    pub fn set_namespace_bytes(&self, namespace: &[u8]) -> Result<(), Error> {
+    pub fn set_namespace_bytes(&self, namespace: &crate::BStr) -> Result<(), Error> {
         todo!()
     }
 
@@ -455,7 +454,7 @@ impl Repository {
     ///
     /// Otherwise, the HEAD will be detached and will directly point to the
     /// commit.
-    pub fn set_head_bytes(&self, refname: &[u8]) -> Result<(), Error> {
+    pub fn set_head_bytes(&self, refname: &crate::BStr) -> Result<(), Error> {
         todo!()
     }
 
@@ -607,21 +606,21 @@ impl Repository {
         todo!()
     }
 
-    /// Get the value of a git attribute for a path as a byte slice.
+    /// Get the value of a git attribute for a path as a byte string.
     ///
-    /// This function will return a special byte slice if the attribute is set to a special value.
-    /// Interpreting the special byte slice is discouraged. You should always use
+    /// This function will return a special byte string if the attribute is set to a special value.
+    /// Interpreting the special byte string is discouraged. You should always use
     /// [`AttrValue::from_bytes`](crate::AttrValue::from_bytes) to interpret the return value and
     /// avoid the special string.
     ///
     /// As such, the return type of this function will probably be changed in the next major version
-    /// to prevent interpreting the returned byte slice without checking whether it's special.
+    /// to prevent interpreting the returned byte string without checking whether it's special.
     pub fn get_attr_bytes(
         &self,
         path: &Path,
         name: &str,
         flags: crate::AttrCheckFlags,
-    ) -> Result<Option<&[u8]>, Error> {
+    ) -> Result<Option<&crate::BStr>, Error> {
         todo!()
     }
 
@@ -740,7 +739,7 @@ impl Repository {
         todo!()
     }
 
-    /// Create a commit object and return that as a Buf.
+    /// Create a commit object and return that as a byte string.
     ///
     /// That can be converted to a string like this `str::from_utf8(&buf).unwrap().to_string()`.
     /// And that string can be passed to the `commit_signed` function,
@@ -752,7 +751,7 @@ impl Repository {
         message: &str,
         tree: &Tree,
         parents: &[&Commit],
-    ) -> Result<Buf, Error> {
+    ) -> Result<BString, Error> {
         todo!()
     }
 
@@ -783,7 +782,7 @@ impl Repository {
         &self,
         commit_id: &Oid,
         signature_field: Option<&str>,
-    ) -> Result<(Buf, Buf), Error> {
+    ) -> Result<(BString, BString), Error> {
         todo!()
     }
 
@@ -1181,7 +1180,7 @@ impl Repository {
     /// Returning `false` from `cb` causes the iteration to break early.
     pub fn tag_foreach<T>(&self, cb: T) -> Result<(), Error>
     where
-        T: FnMut(Oid, &[u8]) -> bool,
+        T: FnMut(Oid, &crate::BStr) -> bool,
     {
         todo!()
     }
@@ -1736,20 +1735,20 @@ impl Repository {
     }
 
     /// Find the remote name of a remote-tracking branch
-    pub fn branch_remote_name(&self, refname: &str) -> Result<Buf, Error> {
+    pub fn branch_remote_name(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
     /// Retrieves the name of the reference supporting the remote tracking branch,
     /// given the name of a local branch reference.
-    pub fn branch_upstream_name(&self, refname: &str) -> Result<Buf, Error> {
+    pub fn branch_upstream_name(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
     /// Retrieve the name of the upstream remote of a local branch.
     ///
     /// `refname` must be in the form `refs/heads/{branch_name}`
-    pub fn branch_upstream_remote(&self, refname: &str) -> Result<Buf, Error> {
+    pub fn branch_upstream_remote(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
@@ -1757,7 +1756,7 @@ impl Repository {
     /// configured in "branch.*.merge"
     ///
     /// `refname` must be in the form `refs/heads/{branch_name}`
-    pub fn branch_upstream_merge(&self, refname: &str) -> Result<Buf, Error> {
+    pub fn branch_upstream_merge(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
@@ -1848,12 +1847,12 @@ impl Repository {
     /// `callback` will be called with with following arguments:
     ///
     /// - `&str`: the reference name
-    /// - `&[u8]`: the remote URL
+    /// - `&crate::BStr`: the remote URL
     /// - `&Oid`: the reference target OID
     /// - `bool`: was the reference the result of a merge
     pub fn fetchhead_foreach<C>(&self, callback: C) -> Result<(), Error>
     where
-        C: FnMut(&str, &[u8], &Oid, bool) -> bool,
+        C: FnMut(&str, &crate::BStr, &Oid, bool) -> bool,
     {
         todo!()
     }

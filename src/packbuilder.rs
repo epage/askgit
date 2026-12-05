@@ -109,7 +109,7 @@ impl<'cb> PackBuilder<'cb> {
     ///
     /// The packfile's name is derived from the packfile's content. This is only
     /// correct after the packfile has been written.
-    pub fn name_bytes(&self) -> Option<&[u8]> {
+    pub fn name_bytes(&self) -> Option<&crate::BStr> {
         todo!()
     }
 }

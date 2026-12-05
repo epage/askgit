@@ -132,13 +132,13 @@ impl Config {
         todo!()
     }
 
-    /// Get the value of a string config variable as a byte slice.
+    /// Get the value of a string config variable as a byte string.
     ///
     /// For consistency reasons, this method can only be called on a [`snapshot`].
     /// An error will be returned otherwise.
     ///
     /// [`snapshot`]: `crate::Config::snapshot`
-    pub fn get_bytes(&self, name: &str) -> Result<&[u8], Error> {
+    pub fn get_bytes(&self, name: &str) -> Result<&crate::BStr, Error> {
         todo!()
     }
 
@@ -276,19 +276,19 @@ impl Config {
     ///
     /// Interprets "true", "yes", "on", 1, or any non-zero number as true.
     /// Interprets "false", "no", "off", 0, or an empty string as false.
-    pub fn parse_bool<S: AsRef<[u8]>>(s: S) -> Result<bool, Error> {
+    pub fn parse_bool<S: AsRef<crate::BStr>>(s: S) -> Result<bool, Error> {
         todo!()
     }
 
     /// Parse a string as an i32; handles suffixes like k, M, or G, and
     /// multiplies by the appropriate power of 1024.
-    pub fn parse_i32<S: AsRef<[u8]>>(s: S) -> Result<i32, Error> {
+    pub fn parse_i32<S: AsRef<crate::BStr>>(s: S) -> Result<i32, Error> {
         todo!()
     }
 
     /// Parse a string as an i64; handles suffixes like k, M, or G, and
     /// multiplies by the appropriate power of 1024.
-    pub fn parse_i64<S: AsRef<[u8]>>(s: S) -> Result<i64, Error> {
+    pub fn parse_i64<S: AsRef<crate::BStr>>(s: S) -> Result<i64, Error> {
         todo!()
     }
 }
@@ -306,8 +306,8 @@ impl ConfigEntry {
         todo!()
     }
 
-    /// Gets the name of this entry as a byte slice.
-    pub fn name_bytes(&self) -> &[u8] {
+    /// Gets the name of this entry as a byte string.
+    pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
@@ -320,12 +320,12 @@ impl ConfigEntry {
         todo!()
     }
 
-    /// Gets the value of this entry as a byte slice.
+    /// Gets the value of this entry as a byte string.
     ///
     /// # Panics
     ///
     /// Panics when no value is defined.
-    pub fn value_bytes(&self) -> &[u8] {
+    pub fn value_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
