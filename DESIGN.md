@@ -9,3 +9,4 @@ a `#[cfg(feature = "unstable-todo")]` gated function should be added with `todo!
 A type from git2 that is only used by `unstable-todo`-gated functions should also be gated by that feature.
 When adding these placeholders,
 omit details specific to the libgit2 backend like handle lifetimes, explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
+Replace git2 wrappers around C containers (e.g. `StringArray`) with Rust containers.
