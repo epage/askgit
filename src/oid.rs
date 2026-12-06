@@ -1,6 +1,9 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use std::fmt;
 
+#[cfg(feature = "unstable-todo")]
 /// Unique identity of any object (commit, tree, blob, tag).
 #[derive(Debug, Copy, Clone, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct Oid {
@@ -8,6 +11,7 @@ pub struct Oid {
     _id: [u8; 32],
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Oid {
     /// An all-zero SHA1 OID.
     pub const ZERO_SHA1: Self = Self {
@@ -21,6 +25,7 @@ impl Oid {
         _id: [0; 32],
     };
 
+    #[cfg(feature = "unstable-todo")]
     /// Parses a hex-formatted object id with a specific object format.
     ///
     /// # Errors
@@ -35,6 +40,7 @@ impl Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Parse a raw object id into an Oid structure.
     ///
     /// If the array given is not 20 bytes in length, an error is returned.
@@ -42,6 +48,7 @@ impl Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hashes the provided data as an object of the provided type,
     /// with a specific object format.
     pub fn hash_object(
@@ -52,6 +59,7 @@ impl Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hashes the content of a file as an object of the provided type,
     /// with a specific object format.
     pub fn hash_file<P: AsRef<std::path::Path>>(
@@ -62,17 +70,20 @@ impl Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// View this OID as a byte-slice in its logical length:
     /// 20 bytes for SHA1, 32 bytes for SHA256.
     pub fn as_bytes(&self) -> &[u8] {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Test if this OID is all zeros.
     pub fn is_zero(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the [`ObjectFormat`] of this OID.
     ///
     /// Without the `unstable-sha256` feature, this always returns
@@ -82,6 +93,7 @@ impl Oid {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl fmt::Display for Oid {
     /// Hex-encode this Oid into a formatter.
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
@@ -89,6 +101,7 @@ impl fmt::Display for Oid {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl std::str::FromStr for Oid {
     type Err = Error;
 
@@ -106,12 +119,14 @@ impl std::str::FromStr for Oid {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl AsRef<[u8]> for Oid {
     fn as_ref(&self) -> &[u8] {
         todo!()
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Object ID format (hash algorithm).
 #[derive(Debug, Copy, Clone, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub enum ObjectFormat {
@@ -121,13 +136,16 @@ pub enum ObjectFormat {
     Sha256,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl ObjectFormat {
+    #[cfg(feature = "unstable-todo")]
     /// Convert an object format to its string representation.
     pub fn str(&self) -> &'static str {
         todo!()
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl fmt::Display for ObjectFormat {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         todo!()

@@ -1,3 +1,4 @@
+#[cfg(feature = "unstable-todo")]
 /// All possible states of an attribute.
 ///
 /// This enum is used to interpret the value returned by
@@ -17,7 +18,9 @@ pub enum AttrValue<'string> {
     Unspecified,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'string> AttrValue<'string> {
+    #[cfg(feature = "unstable-todo")]
     /// Returns the state of an attribute by inspecting its [value](crate::Repository::get_attr)
     /// by a [string](prim@str).
     ///
@@ -27,6 +30,7 @@ impl<'string> AttrValue<'string> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the state of an attribute by inspecting its [value](crate::Repository::get_attr_bytes)
     /// by a [byte string](crate::BStr).
     ///
@@ -36,6 +40,7 @@ impl<'string> AttrValue<'string> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the state of an attribute just like [`AttrValue::from_bytes`], but skips UTF-8
     /// validation and always returns [`AttrValue::Bytes`] when it's set to a string.
     pub fn always_bytes(value: Option<&'string crate::BStr>) -> Self {
@@ -43,6 +48,7 @@ impl<'string> AttrValue<'string> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Compare two [`AttrValue`]s.
 ///
 /// Note that this implementation does not differentiate between [`AttrValue::String`] and

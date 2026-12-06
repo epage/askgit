@@ -65,105 +65,55 @@ To clone using SSH, refer to [RepoBuilder](./build/struct.RepoBuilder.html).
 #![warn(clippy::print_stderr)]
 #![warn(clippy::print_stdout)]
 
-#[cfg(feature = "unstable-todo")]
 mod apply;
-#[cfg(feature = "unstable-todo")]
 mod attr;
-#[cfg(feature = "unstable-todo")]
 mod blame;
-#[cfg(feature = "unstable-todo")]
 mod blob;
-#[cfg(feature = "unstable-todo")]
 mod branch;
-#[cfg(feature = "unstable-todo")]
 pub mod build;
-#[cfg(feature = "unstable-todo")]
 pub mod cert;
-#[cfg(feature = "unstable-todo")]
 mod cherrypick;
-#[cfg(feature = "unstable-todo")]
 mod commit;
-#[cfg(feature = "unstable-todo")]
 mod config;
-#[cfg(feature = "unstable-todo")]
 mod cred;
-#[cfg(feature = "unstable-todo")]
 mod describe;
-#[cfg(feature = "unstable-todo")]
 mod diff;
-#[cfg(feature = "unstable-todo")]
 mod email;
-#[cfg(feature = "unstable-todo")]
 mod error;
-#[cfg(feature = "unstable-todo")]
 mod index;
-#[cfg(feature = "unstable-todo")]
 mod indexer;
-#[cfg(feature = "unstable-todo")]
 mod mailmap;
-#[cfg(feature = "unstable-todo")]
 mod merge;
-#[cfg(feature = "unstable-todo")]
 mod message;
-#[cfg(feature = "unstable-todo")]
 mod note;
-#[cfg(feature = "unstable-todo")]
 mod object;
-#[cfg(feature = "unstable-todo")]
 mod odb;
-#[cfg(feature = "unstable-todo")]
 mod oid;
-#[cfg(feature = "unstable-todo")]
 mod packbuilder;
-#[cfg(feature = "unstable-todo")]
 mod patch;
-#[cfg(feature = "unstable-todo")]
 mod pathspec;
-#[cfg(feature = "unstable-todo")]
 mod proxy_options;
-#[cfg(feature = "unstable-todo")]
 mod push_update;
-#[cfg(feature = "unstable-todo")]
 mod rebase;
-#[cfg(feature = "unstable-todo")]
 mod refdb;
-#[cfg(feature = "unstable-todo")]
 mod reference;
-#[cfg(feature = "unstable-todo")]
 mod reflog;
-#[cfg(feature = "unstable-todo")]
 mod refspec;
-#[cfg(feature = "unstable-todo")]
 mod remote;
-#[cfg(feature = "unstable-todo")]
 mod remote_callbacks;
-#[cfg(feature = "unstable-todo")]
 mod repo;
-#[cfg(feature = "unstable-todo")]
 mod revert;
-#[cfg(feature = "unstable-todo")]
 mod revspec;
-#[cfg(feature = "unstable-todo")]
 mod revwalk;
-#[cfg(feature = "unstable-todo")]
 mod signature;
-#[cfg(feature = "unstable-todo")]
 mod stash;
-#[cfg(feature = "unstable-todo")]
 mod status;
-#[cfg(feature = "unstable-todo")]
 mod submodule;
-#[cfg(feature = "unstable-todo")]
 mod tag;
-#[cfg(feature = "unstable-todo")]
 mod time;
-#[cfg(feature = "unstable-todo")]
 mod transaction;
-#[cfg(feature = "unstable-todo")]
 mod tree;
-#[cfg(feature = "unstable-todo")]
 mod treebuilder;
-#[cfg(feature = "unstable-todo")]
 mod worktree;
 
 #[cfg(feature = "unstable-todo")]
@@ -679,16 +629,19 @@ pub enum ObjectType {
 
 #[cfg(feature = "unstable-todo")]
 impl ObjectType {
+    #[cfg(feature = "unstable-todo")]
     /// Convert an object type to its string representation.
     pub fn str(&self) -> &'static str {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Determine if the given `git_object_t` is a valid loose object type.
     pub fn is_loose(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Convert a string object type representation to its object type.
     #[allow(clippy::should_implement_trait, reason = "mirror the git2 API")]
     pub fn from_str(s: &str) -> Option<Self> {
@@ -716,6 +669,7 @@ pub enum ReferenceType {
 
 #[cfg(feature = "unstable-todo")]
 impl ReferenceType {
+    #[cfg(feature = "unstable-todo")]
     /// Convert an object type to its string representation.
     pub fn str(&self) -> &'static str {
         todo!()

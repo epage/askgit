@@ -1,13 +1,18 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
 
+#[cfg(feature = "unstable-todo")]
 /// A revwalk allows traversal of the commit graph defined by including one or
 /// more leaves and excluding one or more roots.
 pub struct Revwalk {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Revwalk {
+    #[cfg(feature = "unstable-todo")]
     /// Reset a revwalk to allow re-configuring it.
     ///
     /// The revwalk is automatically reset when iteration of its commits
@@ -16,11 +21,13 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the order in which commits are visited.
     pub fn set_sorting(&mut self, sort_mode: crate::Sort) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Simplify the history by first-parent
     ///
     /// No parents other than the first for each commit will be enqueued.
@@ -28,6 +35,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Mark a commit to start traversal from.
     ///
     /// The given OID must belong to a commitish on the walked repository.
@@ -39,6 +47,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Push the repository's HEAD
     ///
     /// For more information, see `push`.
@@ -46,6 +55,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Push matching references
     ///
     /// The OIDs pointed to by the references that match the given glob pattern
@@ -60,6 +70,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Push and hide the respective endpoints of the given range.
     ///
     /// The range should be of the form `<commit>..<commit>` where each
@@ -69,6 +80,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Push the OID pointed to by a reference
     ///
     /// The reference must point to a commitish.
@@ -76,11 +88,13 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Mark a commit as not of interest to this revwalk.
     pub fn hide(&mut self, oid: Oid) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hide all commits for which the callback returns true from
     /// the walk.
     pub fn with_hide_callback<'cb, C>(
@@ -93,6 +107,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hide the repository's HEAD
     ///
     /// For more information, see `hide`.
@@ -100,6 +115,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hide matching references.
     ///
     /// The OIDs pointed to by the references that match the given glob pattern
@@ -114,6 +130,7 @@ impl Revwalk {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Hide the OID pointed to by a reference.
     ///
     /// The reference must point to a commitish.
@@ -122,6 +139,7 @@ impl Revwalk {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Iterator for Revwalk {
     type Item = Result<Oid, Error>;
 
@@ -130,6 +148,7 @@ impl Iterator for Revwalk {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A `Revwalk` with an associated "hide callback", see `with_hide_callback`
 pub struct RevwalkWithHideCb<'cb, C>
 where
@@ -138,7 +157,9 @@ where
     _private: std::marker::PhantomData<(&'cb (), C)>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb, C: FnMut(Oid) -> bool> RevwalkWithHideCb<'cb, C> {
+    #[cfg(feature = "unstable-todo")]
     /// Consumes the `RevwalkWithHideCb` and returns the contained `Revwalk`.
     ///
     /// Note that this will reset the `Revwalk`.
@@ -147,6 +168,7 @@ impl<'cb, C: FnMut(Oid) -> bool> RevwalkWithHideCb<'cb, C> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb, C: FnMut(Oid) -> bool> Iterator for RevwalkWithHideCb<'cb, C> {
     type Item = Result<Oid, Error>;
 

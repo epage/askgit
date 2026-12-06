@@ -1,11 +1,17 @@
 //! Builder-pattern objects for configuration various git operations.
 
+#[cfg(feature = "unstable-todo")]
 use crate::CheckoutNotificationType;
+#[cfg(feature = "unstable-todo")]
 use crate::DiffFile;
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Repository;
+#[cfg(feature = "unstable-todo")]
 use std::path::Path;
 
+#[cfg(feature = "unstable-todo")]
 /// A builder struct which is used to build configuration for cloning a new git
 /// repository.
 ///
@@ -48,7 +54,9 @@ pub struct RepoBuilder<'cb> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'cb>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb> RepoBuilder<'cb> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new repository builder with all of the default configuration.
     ///
     /// When ready, the `clone()` method can be used to clone a new repository
@@ -57,12 +65,14 @@ impl<'cb> RepoBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether the repository will be cloned as a bare repository or
     /// not.
     pub fn bare(&mut self, bare: bool) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Specify the name of the branch to check out after the clone.
     ///
     /// If not specified, the remote's default branch will be used.
@@ -70,6 +80,7 @@ impl<'cb> RepoBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Configures options for bypassing the git-aware transport on clone.
     ///
     /// Bypassing it means that instead of a fetch Git will copy the object
@@ -79,12 +90,14 @@ impl<'cb> RepoBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Configure the checkout which will be performed by consuming a checkout
     /// builder.
     pub fn with_checkout(&mut self, checkout: CheckoutBuilder<'cb>) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Options which control the fetch, including callbacks.
     ///
     /// The callbacks are used for reporting fetch progress, and for acquiring
@@ -93,6 +106,7 @@ impl<'cb> RepoBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Configures a callback used to create the git remote, prior to its being
     /// used to perform the clone operation.
     pub fn remote_create<F>(&mut self, f: F) -> &mut Self
@@ -102,6 +116,7 @@ impl<'cb> RepoBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Clone a remote repository.
     ///
     /// This will use the options configured so far to clone the specified URL
@@ -111,12 +126,14 @@ impl<'cb> RepoBuilder<'cb> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Type of callback passed to `RepoBuilder::remote_create`.
 ///
 /// The second and third arguments are the remote's name and the remote's URL.
 pub type RemoteCreate<'cb> =
     dyn for<'a> FnMut(&'a Repository, &str, &str) -> Result<crate::Remote, Error> + 'cb;
 
+#[cfg(feature = "unstable-todo")]
 /// A builder struct for git tree updates.
 ///
 /// Paths passed to `remove` and `upsert` can be multi-component paths, i.e. they
@@ -131,17 +148,21 @@ pub struct TreeUpdateBuilder {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl TreeUpdateBuilder {
+    #[cfg(feature = "unstable-todo")]
     /// Create a new empty series of updates.
     pub fn new() -> Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add an update removing the specified `path` from a tree.
     pub fn remove<T: AsRef<Path>>(&mut self, path: T) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add an update setting the specified `path` to a specific Oid, whether it currently exists
     /// or not.
     pub fn upsert<T: AsRef<Path>>(
@@ -153,6 +174,7 @@ impl TreeUpdateBuilder {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new tree from the specified baseline and this series of updates.
     ///
     /// The baseline tree must exist in the specified repository.
@@ -165,31 +187,37 @@ impl TreeUpdateBuilder {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A builder struct for configuring checkouts of a repository.
 #[derive(Default)]
 pub struct CheckoutBuilder<'cb> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'cb>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb> CheckoutBuilder<'cb> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new builder for checkouts with all of its default
     /// configuration.
     pub fn new() -> Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate that this checkout should perform a dry run by checking for
     /// conflicts but not make any actual changes.
     pub fn dry_run(&mut self) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Take any action necessary to get the working directory to match the
     /// target including potentially discarding modified files.
     pub fn force(&mut self) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate that the checkout should be performed safely, allowing new
     /// files to be created but not overwriting existing files or changes.
     ///
@@ -198,6 +226,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// In safe mode, create files that don't exist.
     ///
     /// Defaults to false.
@@ -205,6 +234,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// In safe mode, apply safe file updates even when there are conflicts
     /// instead of canceling the checkout.
     ///
@@ -213,6 +243,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove untracked files from the working dir.
     ///
     /// Defaults to false.
@@ -220,6 +251,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove ignored files from the working dir.
     ///
     /// Defaults to false.
@@ -227,6 +259,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Only update the contents of files that already exist.
     ///
     /// If set, files will not be created or deleted.
@@ -236,6 +269,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// When set to false, prevents checkout from writing the updated files'
     /// information to the index.
     ///
@@ -244,6 +278,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether the index and git attributes should be refreshed from
     /// disk before any operations.
     ///
@@ -252,6 +287,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Skip files with unmerged index entries.
     ///
     /// Defaults to false.
@@ -259,6 +295,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether the checkout should proceed on conflicts by using the
     /// stage 2 version of the file ("ours").
     ///
@@ -267,6 +304,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether the checkout should proceed on conflicts by using the
     /// stage 3 version of the file ("theirs").
     ///
@@ -275,6 +313,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether ignored files should be overwritten during the checkout.
     ///
     /// Defaults to true.
@@ -282,6 +321,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether a normal merge file should be written for conflicts.
     ///
     /// Defaults to false.
@@ -289,6 +329,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Specify for which notification types to invoke the notification
     /// callback.
     ///
@@ -297,6 +338,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicates whether to include common ancestor data in diff3 format files
     /// for conflicts.
     ///
@@ -305,17 +347,20 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Treat paths specified in [`CheckoutBuilder::path`] as exact file paths
     /// instead of as pathspecs.
     pub fn disable_pathspec_match(&mut self, on: bool) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Indicate whether to apply filters like CRLF conversion.
     pub fn disable_filters(&mut self, disable: bool) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the mode with which new directories are created.
     ///
     /// Default is 0755
@@ -323,6 +368,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the mode with which new files are created.
     ///
     /// The default is 0644 or 0755 as dictated by the blob.
@@ -330,6 +376,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a path to be checked out.
     ///
     /// The path is a [pathspec] pattern, unless
@@ -343,26 +390,31 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the directory to check out to
     pub fn target_dir(&mut self, dst: &Path) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The name of the common ancestor side of conflicts
     pub fn ancestor_label(&mut self, label: &str) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The name of the common our side of conflicts
     pub fn our_label(&mut self, label: &str) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The name of the common their side of conflicts
     pub fn their_label(&mut self, label: &str) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set a callback to receive notifications of checkout progress.
     pub fn progress<F>(&mut self, cb: F) -> &mut Self
     where
@@ -371,6 +423,7 @@ impl<'cb> CheckoutBuilder<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set a callback to receive checkout notifications.
     ///
     /// Callbacks are invoked prior to modifying any files on disk.
@@ -390,12 +443,14 @@ impl<'cb> CheckoutBuilder<'cb> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Checkout progress notification callback.
 ///
 /// The first argument is the path for the notification, the next is the number
 /// of completed steps so far, and the final is the total number of steps.
 pub type Progress<'a> = dyn FnMut(Option<&Path>, usize, usize) + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// Checkout notifications callback.
 ///
 /// The first argument is the notification type, the next is the path for the
@@ -412,6 +467,7 @@ pub type Notify<'a> = dyn FnMut(
     ) -> bool
     + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// Options that can be passed to `RepoBuilder::clone_local`.
 #[derive(Clone, Copy)]
 #[non_exhaustive]

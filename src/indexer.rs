@@ -1,5 +1,7 @@
+#[cfg(feature = "unstable-todo")]
 use std::io;
 
+#[cfg(feature = "unstable-todo")]
 /// A stream to write and index a packfile
 ///
 /// This is equivalent to [`crate::OdbPackwriter`], but allows to store the pack
@@ -9,7 +11,9 @@ pub struct Indexer<'cb> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'cb>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb> Indexer<'cb> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new indexer with a specific object format.
     ///
     /// The [`crate::Odb`] is used to resolve base objects when fixing thin packs. It
@@ -31,6 +35,7 @@ impl<'cb> Indexer<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Finalize the pack and index
     ///
     /// Resolves any pending deltas and writes out the index file. The returned
@@ -41,6 +46,7 @@ impl<'cb> Indexer<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The callback through which progress is monitored. Be aware that this is
     /// called inline, so performance may be affected.
     pub fn progress<F>(&mut self, cb: F) -> &mut Self
@@ -51,6 +57,7 @@ impl<'cb> Indexer<'cb> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl io::Write for Indexer<'_> {
     fn write(&mut self, buf: &[u8]) -> io::Result<usize> {
         todo!()
@@ -61,54 +68,65 @@ impl io::Write for Indexer<'_> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Struct representing the progress by an in-flight transfer.
 pub struct Progress {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Progress {
+    #[cfg(feature = "unstable-todo")]
     /// Number of objects in the packfile being downloaded
     pub fn total_objects(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Received objects that have been hashed
     pub fn indexed_objects(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Objects which have been downloaded
     pub fn received_objects(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Locally-available objects that have been injected in order to fix a thin
     /// pack.
     pub fn local_objects(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Number of deltas in the packfile being downloaded
     pub fn total_deltas(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Received deltas that have been hashed.
     pub fn indexed_deltas(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Size of the packfile received up to now
     pub fn received_bytes(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Convert this to an owned version of `Progress`.
     pub fn to_owned(&self) -> Self {
         todo!()
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Callback to be invoked while indexing is in progress.
 ///
 /// This callback will be periodically called with updates to the progress of

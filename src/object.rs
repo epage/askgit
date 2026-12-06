@@ -1,9 +1,15 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Blob;
+#[cfg(feature = "unstable-todo")]
 use crate::Commit;
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Tag;
+#[cfg(feature = "unstable-todo")]
 use crate::Tree;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to represent a git [object][1]
 ///
 /// [1]: http://git-scm.com/book/en/Git-Internals-Git-Objects
@@ -12,12 +18,15 @@ pub struct Object {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Object {
+    #[cfg(feature = "unstable-todo")]
     /// Get the id (SHA1) of a repository object
     pub fn id(&self) -> crate::Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the object type of an object.
     ///
     /// If the type is unknown, then `None` is returned.
@@ -25,6 +34,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively peel an object until an object of the specified type is met.
     ///
     /// If you pass `Any` as the target type, then the object will be
@@ -34,26 +44,31 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively peel an object until a blob is found
     pub fn peel_to_blob(&self) -> Result<Blob, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively peel an object until a commit is found
     pub fn peel_to_commit(&self) -> Result<Commit, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively peel an object until a tag is found
     pub fn peel_to_tag(&self) -> Result<Tag, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively peel an object until a tree is found
     pub fn peel_to_tree(&self) -> Result<Tree, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get a short abbreviated OID string for the object
     ///
     /// This starts at the "core.abbrev" length (default 7 characters) and
@@ -64,6 +79,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to view this object as a commit.
     ///
     /// Returns `None` if the object is not actually a commit.
@@ -71,6 +87,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to consume this object and return a commit.
     ///
     /// Returns `Err(self)` if this object is not actually a commit.
@@ -78,6 +95,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to view this object as a tag.
     ///
     /// Returns `None` if the object is not actually a tag.
@@ -85,6 +103,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to consume this object and return a tag.
     ///
     /// Returns `Err(self)` if this object is not actually a tag.
@@ -92,6 +111,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to view this object as a tree.
     ///
     /// Returns `None` if the object is not actually a tree.
@@ -99,6 +119,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to consume this object and return a tree.
     ///
     /// Returns `Err(self)` if this object is not actually a tree.
@@ -106,6 +127,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to view this object as a blob.
     ///
     /// Returns `None` if the object is not actually a blob.
@@ -113,6 +135,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to consume this object and return a blob.
     ///
     /// Returns `Err(self)` if this object is not actually a blob.
@@ -120,6 +143,7 @@ impl Object {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Describes a commit
     ///
     /// Performs a describe operation on this commitish object.
