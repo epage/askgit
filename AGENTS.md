@@ -24,7 +24,9 @@ suggest any adjustments needed to bring the commit structure in line with
 
 # Feedback
 
-When being corrected,
-if there are any meaningful improvements that could be made to this or any of the linked documents that could avoid that class of correction,
-please suggest them.
 Treat a follow-up request that reverses a decision or fixes an omission in your previous work as a correction, even when phrased as a direct task.
+
+When corrected,
+consider what led to the mistake.
+If a change to this file or a linked document would have helped prevent it,
+suggest the change and explain what you would have done differently.
