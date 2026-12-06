@@ -1,6 +1,9 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to represent a git [reference][1].
 ///
 /// [1]: http://git-scm.com/book/en/Git-Internals-Git-References
@@ -9,7 +12,9 @@ pub struct Reference {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Reference {
+    #[cfg(feature = "unstable-todo")]
     /// Ensure the reference name is well-formed.
     ///
     /// Validation is performed as if [`ReferenceFormat::ALLOW_ONELEVEL`]
@@ -35,6 +40,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Normalize reference name and check validity.
     ///
     /// This will normalize the reference name by collapsing runs of adjacent
@@ -111,6 +117,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Delete an existing reference.
     ///
     /// This method works for both direct and symbolic references. The reference
@@ -122,26 +129,31 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Check if a reference is a local branch.
     pub fn is_branch(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Check if a reference is a note.
     pub fn is_note(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Check if a reference is a remote tracking branch
     pub fn is_remote(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Check if a reference is a tag
     pub fn is_tag(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the reference type of a reference.
     ///
     /// If the type is unknown, then `None` is returned.
@@ -149,16 +161,19 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the full name of a reference.
     pub fn name(&self) -> Result<&str, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the full name of a reference.
     pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the full shorthand of a reference.
     ///
     /// This will transform the reference name into a name "human-readable"
@@ -167,11 +182,13 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the full shorthand of a reference.
     pub fn shorthand_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the OID pointed to by a direct reference.
     ///
     /// Only available if the reference is direct (i.e. an object id reference,
@@ -180,6 +197,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Return the peeled OID target of this reference.
     ///
     /// This peeled OID only applies to direct references that point to a hard
@@ -188,6 +206,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get full name to the reference pointed to by a symbolic reference.
     ///
     /// May return `Ok(None)` if the reference is not symbolic.
@@ -195,6 +214,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get full name to the reference pointed to by a symbolic reference.
     ///
     /// Only available if the reference is symbolic.
@@ -202,6 +222,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Resolve a symbolic reference to a direct reference.
     ///
     /// This method iteratively peels a symbolic reference until it resolves to
@@ -213,6 +234,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Peel a reference to an object
     ///
     /// This method recursively peels the reference until it reaches
@@ -221,6 +243,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Peel a reference to a blob
     ///
     /// This method recursively peels the reference until it reaches
@@ -229,6 +252,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Peel a reference to a commit
     ///
     /// This method recursively peels the reference until it reaches
@@ -237,6 +261,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Peel a reference to a tree
     ///
     /// This method recursively peels the reference until it reaches
@@ -245,6 +270,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Peel a reference to a tag
     ///
     /// This method recursively peels the reference until it reaches
@@ -253,6 +279,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Rename an existing reference.
     ///
     /// This method works for both direct and symbolic references.
@@ -263,6 +290,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Conditionally create a new reference with the same name as the given
     /// reference but a different OID target. The reference must be a direct
     /// reference, otherwise this will fail.
@@ -273,6 +301,7 @@ impl Reference {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new reference with the same name as the given reference but a
     /// different symbolic target. The reference must be a symbolic reference,
     /// otherwise this will fail.
@@ -291,12 +320,15 @@ impl Reference {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// An iterator over the references in a repository.
 pub struct References {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl References {
+    #[cfg(feature = "unstable-todo")]
     /// Consumes a `References` iterator to create an iterator over just the
     /// name of some references.
     ///
@@ -309,6 +341,7 @@ impl References {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Iterator for References {
     type Item = Result<Reference, Error>;
 
@@ -317,11 +350,13 @@ impl Iterator for References {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// An iterator over the names of references in a repository.
 pub struct ReferenceNames<'references> {
     _private: std::marker::PhantomData<&'references ()>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'references> Iterator for ReferenceNames<'references> {
     type Item = Result<&'references str, Error>;
 

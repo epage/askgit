@@ -1,6 +1,9 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::TreeEntry;
 
+#[cfg(feature = "unstable-todo")]
 /// Constructor for in-memory trees (low-level)
 ///
 /// You probably want to use [`build::TreeUpdateBuilder`] instead.
@@ -14,22 +17,27 @@ pub struct TreeBuilder {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl TreeBuilder {
+    #[cfg(feature = "unstable-todo")]
     /// Clear all the entries in the builder
     pub fn clear(&mut self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the number of entries
     pub fn len(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Return `true` if there is no entry
     pub fn is_empty(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get en entry from the builder from its filename
     pub fn get<P>(&self, filename: P) -> Result<Option<TreeEntry>, Error>
     where
@@ -38,6 +46,7 @@ impl TreeBuilder {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add or update an entry in the builder
     ///
     /// No attempt is made to ensure that the provided Oid points to
@@ -54,11 +63,13 @@ impl TreeBuilder {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove an entry from the builder by its filename
     pub fn remove<P: AsRef<std::path::Path>>(&mut self, filename: P) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Selectively remove entries from the tree
     ///
     /// Values for which the filter returns `true` will be kept.
@@ -69,6 +80,7 @@ impl TreeBuilder {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Write the contents of the `TreeBuilder` as a Tree object and
     /// return its Oid
     pub fn write(&self) -> Result<crate::Oid, Error> {

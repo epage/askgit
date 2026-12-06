@@ -1,28 +1,53 @@
+#[cfg(feature = "unstable-todo")]
 use crate::AnnotatedCommit;
+#[cfg(feature = "unstable-todo")]
 use crate::BString;
+#[cfg(feature = "unstable-todo")]
 use crate::Blob;
+#[cfg(feature = "unstable-todo")]
 use crate::Branch;
+#[cfg(feature = "unstable-todo")]
 use crate::Commit;
+#[cfg(feature = "unstable-todo")]
 use crate::Diff;
+#[cfg(feature = "unstable-todo")]
 use crate::DiffOptions;
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Index;
+#[cfg(feature = "unstable-todo")]
 use crate::IndexEntry;
+#[cfg(feature = "unstable-todo")]
 use crate::MergeOptions;
+#[cfg(feature = "unstable-todo")]
 use crate::Object;
+#[cfg(feature = "unstable-todo")]
 use crate::ObjectFormat;
+#[cfg(feature = "unstable-todo")]
 use crate::Odb;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
+#[cfg(feature = "unstable-todo")]
 use crate::Reference;
+#[cfg(feature = "unstable-todo")]
 use crate::Remote;
+#[cfg(feature = "unstable-todo")]
 use crate::RepositoryOpenFlags;
+#[cfg(feature = "unstable-todo")]
 use crate::Signature;
+#[cfg(feature = "unstable-todo")]
 use crate::Submodule;
+#[cfg(feature = "unstable-todo")]
 use crate::Tree;
+#[cfg(feature = "unstable-todo")]
 use crate::Worktree;
+#[cfg(feature = "unstable-todo")]
 use crate::build::CheckoutBuilder;
+#[cfg(feature = "unstable-todo")]
 use std::path::Path;
 
+#[cfg(feature = "unstable-todo")]
 /// An owned git repository, representing all state associated with the
 /// underlying filesystem.
 ///
@@ -32,7 +57,9 @@ pub struct Repository {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Repository {
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to open an already-existing bare repository at `path`.
     ///
     /// The path can point to only a bare repository.
@@ -40,6 +67,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find and open an existing repository, respecting git environment
     /// variables.  This acts like `open` with the
     /// [`FROM_ENV`](RepositoryOpenFlags::FROM_ENV) flag, but additionally respects `$GIT_DIR`.
@@ -49,6 +77,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find and open an existing repository, with additional options.
     ///
     /// If flags contains [`NO_SEARCH`](RepositoryOpenFlags::NO_SEARCH), the path must point
@@ -90,11 +119,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to open an already-existing repository from a worktree.
     pub fn open_from_worktree(worktree: &Worktree) -> Result<Self, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to open an already-existing repository at or above `path`
     ///
     /// This starts at `path` and looks up the filesystem hierarchy
@@ -103,6 +134,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to find the path to a git repo for a given path
     ///
     /// This starts at `path` and looks up the filesystem hierarchy
@@ -118,6 +150,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new repository in the specified folder.
     ///
     /// This by default will create any necessary directories to create the
@@ -127,6 +160,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new `--bare` repository in the specified folder.
     ///
     /// The folder must exist prior to invoking this function.
@@ -134,6 +168,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new repository in the specified folder with the given options.
     ///
     /// See `RepositoryInitOptions` struct for more information.
@@ -141,6 +176,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Clone a remote repository.
     ///
     /// See the `RepoBuilder` struct for more information. This function will
@@ -149,6 +185,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Clone a remote repository, initialize and update its submodules
     /// recursively.
     ///
@@ -157,11 +194,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Attempt to wrap an object database as a repository.
     pub fn from_odb(odb: Odb) -> Result<Self, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Execute a rev-parse operation against the `spec` listed.
     ///
     /// The resulting revision specification is returned, or an error is
@@ -170,11 +209,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find a single object, as specified by a revision string.
     pub fn revparse_single(&self, spec: &str) -> Result<Object, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find a single object and intermediate reference by a revision string.
     ///
     /// See `man gitrevisions`, or
@@ -188,37 +229,44 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Tests whether this repository is a bare repository or not.
     pub fn is_bare(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Tests whether this repository is a shallow clone.
     pub fn is_shallow(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Tests whether this repository is a worktree.
     pub fn is_worktree(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Tests whether this repository is empty.
     pub fn is_empty(&self) -> Result<bool, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the path to the `.git` folder for normal repositories or the
     /// repository itself for bare repositories.
     pub fn path(&self) -> &Path {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the object format (hash algorithm) of this repository.
     pub fn object_format(&self) -> ObjectFormat {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the path of the shared common directory for this repository.
     ///
     /// If the repository is bare, it is the root directory for the repository.
@@ -228,11 +276,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns the current state of this repository
     pub fn state(&self) -> crate::RepositoryState {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the path of the working directory for this repository.
     ///
     /// If this repository is bare, then `None` is returned.
@@ -240,6 +290,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the path to the working directory for this repository.
     ///
     /// If `update_link` is true, create/update the gitlink file in the workdir
@@ -249,6 +300,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the currently active namespace for this repository.
     ///
     /// If there is no namespace, Ok(None) is returned.
@@ -256,6 +308,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the currently active namespace for this repository as a byte array.
     ///
     /// If there is no namespace, `None` is returned.
@@ -263,54 +316,64 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the active namespace for this repository.
     pub fn set_namespace(&self, namespace: &str) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the active namespace for this repository as a byte array.
     pub fn set_namespace_bytes(&self, namespace: &crate::BStr) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove the active namespace for this repository.
     pub fn remove_namespace(&self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Retrieves the Git merge message.
     /// Remember to remove the message when finished.
     pub fn message(&self) -> Result<String, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove the Git merge message.
     pub fn remove_message(&self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// List all remotes for a given repository
     pub fn remotes(&self) -> Result<Vec<BString>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the information for a particular remote
     pub fn find_remote(&self, name: &str) -> Result<Remote, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a remote with the default fetch refspec to the repository's
     /// configuration.
     pub fn remote(&self, name: &str, url: &str) -> Result<Remote, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a remote with the provided fetch refspec to the repository's
     /// configuration.
     pub fn remote_with_fetch(&self, name: &str, url: &str, fetch: &str) -> Result<Remote, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create an anonymous remote
     ///
     /// Create a remote with the given URL and refspec in memory. You can use
@@ -320,6 +383,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Give a remote a new name
     ///
     /// All remote-tracking branches and configuration settings for the remote
@@ -336,6 +400,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Delete an existing persisted remote.
     ///
     /// All remote-tracking branches and configuration settings for the remote
@@ -344,6 +409,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a fetch refspec to the remote's configuration
     ///
     /// Add the given refspec to the fetch list in the configuration. No loaded
@@ -352,6 +418,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a push refspec to the remote's configuration.
     ///
     /// Add the given refspec to the push list in the configuration. No
@@ -360,6 +427,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the remote's URL in the configuration
     ///
     /// Remote objects already in memory will not be affected. This assumes
@@ -369,6 +437,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the remote's URL for pushing in the configuration.
     ///
     /// Remote objects already in memory will not be affected. This assumes
@@ -380,6 +449,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Sets the current head to the specified object and optionally resets
     /// the index and working tree to match.
     ///
@@ -406,6 +476,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Updates some entries in the index from the target commit tree.
     ///
     /// The scope of the updated entries is determined by the paths being
@@ -421,11 +492,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Retrieve and resolve the reference pointed at by HEAD.
     pub fn head(&self) -> Result<Reference, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Make the repository HEAD point to the specified reference.
     ///
     /// If the provided reference points to a tree or a blob, the HEAD is
@@ -442,6 +515,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Make the repository HEAD point to the specified reference as a byte array.
     ///
     /// If the provided reference points to a tree or a blob, the HEAD is
@@ -458,11 +532,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Determines whether the repository HEAD is detached.
     pub fn head_detached(&self) -> Result<bool, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Make the repository HEAD directly point to the commit.
     ///
     /// If the provided commitish cannot be found in the repository, the HEAD
@@ -477,6 +553,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Make the repository HEAD directly point to the commit.
     ///
     /// If the provided commitish cannot be found in the repository, the HEAD
@@ -492,22 +569,26 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create an iterator for the repo's references
     pub fn references(&self) -> Result<crate::References, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create an iterator for the repo's references that match the specified
     /// glob
     pub fn references_glob(&self, glob: &str) -> Result<crate::References, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Load all submodules for this repository and return them.
     pub fn submodules(&self) -> Result<Vec<Submodule>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gather file status information and populate the returned structure.
     ///
     /// Note that if a pathspec is given in the options to filter the
@@ -521,6 +602,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Test if the ignore rules apply to a given file.
     ///
     /// This function checks the ignore rules to see if they would apply to the
@@ -533,6 +615,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get file status for a single file.
     ///
     /// This tries to get status for the filename that you give. If no files
@@ -553,11 +636,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create an iterator which loops over the requested branches.
     pub fn branches(&self, filter: Option<crate::BranchType>) -> Result<crate::Branches, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the Index file for this repository.
     ///
     /// If a custom index has not been set, the default index for the repository
@@ -566,11 +651,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the Index file for this repository.
     pub fn set_index(&self, index: &mut Index) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the configuration file for this repository.
     ///
     /// If a configuration file has not been set, the default config set for the
@@ -580,6 +667,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the configuration file for this repository.
     ///
     /// This configuration file will be used for all configuration queries involving this
@@ -588,6 +676,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a git attribute for a path as a string.
     ///
     /// This function will return a special string if the attribute is set to a special value.
@@ -606,6 +695,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a git attribute for a path as a byte string.
     ///
     /// This function will return a special byte string if the attribute is set to a special value.
@@ -624,6 +714,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Write an in-memory buffer to the ODB as a blob.
     ///
     /// The Oid returned can in turn be passed to `find_blob` to get a handle to
@@ -632,6 +723,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Read a file from the filesystem and write its content to the Object
     /// Database as a loose blob
     ///
@@ -641,6 +733,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a stream to write blob
     ///
     /// This function may need to buffer the data on disk and will in general
@@ -656,21 +749,25 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects in a repository.
     pub fn find_blob(&self, oid: Oid) -> Result<Blob, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the object database for this repository
     pub fn odb(&self) -> Result<Odb, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Override the object database for this repository
     pub fn set_odb(&self, odb: &Odb) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Suggests that the reference database compress or optimize its
     /// references. This mechanism is implementation specific. For on-disk
     /// reference databases, for example, this may pack all loose references.
@@ -678,16 +775,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the reference database for this repository.
     pub fn refdb(&self) -> Result<crate::Refdb, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Override the reference database for this repository
     pub fn set_refdb(&self, refdb: &crate::Refdb) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new branch pointing at a target commit
     ///
     /// A new direct reference will be created pointing to this target commit.
@@ -697,6 +797,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new branch pointing at a target commit
     ///
     /// This behaves like `Repository::branch()` but takes
@@ -714,11 +815,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a branch by its name in a repository.
     pub fn find_branch(&self, name: &str, branch_type: crate::BranchType) -> Result<Branch, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create new commit in the repository
     ///
     /// If the `update_ref` is not `None`, name of the reference that will be
@@ -739,6 +842,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a commit object and return that as a byte string.
     ///
     /// That can be converted to a string like this `str::from_utf8(&buf).unwrap().to_string()`.
@@ -755,6 +859,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a commit object from the given buffer and signature
     ///
     /// Given the unsigned commit object's contents, its signature and the
@@ -774,6 +879,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Extract the signature from a commit
     ///
     /// Returns a tuple containing the signature in the first value and the
@@ -786,26 +892,31 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the commits in a repository.
     pub fn find_commit(&self, oid: Oid) -> Result<Commit, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the commits in a repository by short hash.
     pub fn find_commit_by_prefix(&self, prefix_hash: &str) -> Result<Commit, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates an `AnnotatedCommit` from the given commit id.
     pub fn find_annotated_commit(&self, id: Oid) -> Result<AnnotatedCommit, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects in a repository.
     pub fn find_object(&self, oid: Oid, kind: Option<crate::ObjectType>) -> Result<Object, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects by id prefix in a repository.
     pub fn find_object_by_prefix(
         &self,
@@ -815,6 +926,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new direct reference.
     ///
     /// This function will return an error if a reference already exists with
@@ -830,6 +942,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Conditionally create new direct reference.
     ///
     /// A direct reference (also called an object id reference) refers directly
@@ -871,6 +984,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new symbolic reference.
     ///
     /// A symbolic reference is a reference name that refers to another
@@ -899,6 +1013,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new symbolic reference.
     ///
     /// This function will return an error if a reference already exists with
@@ -919,11 +1034,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects in a repository.
     pub fn find_reference(&self, name: &str) -> Result<Reference, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects in a repository.
     /// `Repository::find_reference` with teeth; give the method your reference in
     /// human-readable format e.g. 'main' instead of 'refs/heads/main', and it
@@ -932,6 +1049,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference by name and resolve immediately to OID.
     ///
     /// This function provides a quick way to resolve a reference name straight
@@ -941,6 +1059,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a `git_annotated_commit` from the given reference.
     pub fn reference_to_annotated_commit(
         &self,
@@ -949,6 +1068,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a `git_annotated_commit` from `FETCH_HEAD`.
     pub fn annotated_commit_from_fetchhead(
         &self,
@@ -959,6 +1079,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new action signature with default user and now timestamp.
     ///
     /// This looks up the user.name and user.email from the configuration and
@@ -973,6 +1094,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new action signature with default user and now timestamp,
     /// supporting environmental overrides.
     ///
@@ -993,6 +1115,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new action signature with default user and now timestamp,
     /// supporting environmental overrides.
     ///
@@ -1013,6 +1136,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set up a new git submodule for checkout.
     ///
     /// This does "git submodule add" up to the fetch and checkout of the
@@ -1029,6 +1153,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup submodule information by name or path.
     ///
     /// Given either the submodule name or path (they are usually the same),
@@ -1037,6 +1162,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the status for a submodule.
     ///
     /// This looks at a submodule and tries to determine the status.  It
@@ -1049,6 +1175,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the ignore rule for the submodule in the configuration
     ///
     /// This does not affect any currently-loaded instances.
@@ -1060,6 +1187,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the update rule for the submodule in the configuration
     ///
     /// This setting won't affect any existing instances.
@@ -1071,6 +1199,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the URL for the submodule in the configuration
     ///
     /// After calling this, you may wish to call [`Submodule::sync`] to write
@@ -1079,6 +1208,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the branch for the submodule in the configuration
     ///
     /// After calling this, you may wish to call [`Submodule::sync`] to write
@@ -1087,11 +1217,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a reference to one of the objects in a repository.
     pub fn find_tree(&self, oid: Oid) -> Result<Tree, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new `TreeBuilder`, optionally initialized with the
     /// entries of the given Tree.
     ///
@@ -1101,6 +1233,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new tag in the repository from an object
     ///
     /// A new reference will also be created pointing to this tag object. If
@@ -1123,6 +1256,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new tag in the repository from an object without creating a reference.
     ///
     /// The message will not be cleaned up.
@@ -1140,6 +1274,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new lightweight tag pointing at a target object
     ///
     /// A new direct reference will be created pointing to this target object.
@@ -1149,16 +1284,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a tag object from the repository.
     pub fn find_tag(&self, id: Oid) -> Result<crate::Tag, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lookup a tag object by prefix hash from the repository.
     pub fn find_tag_by_prefix(&self, prefix_hash: &str) -> Result<crate::Tag, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Delete an existing tag reference.
     ///
     /// The tag name will be checked for validity, see `tag` for some rules
@@ -1167,6 +1305,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get a list with all the tags in the repository.
     ///
     /// An optional fnmatch pattern can also be specified.
@@ -1174,6 +1313,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Iterate over all tags, calling the callback `cb` on each.
     /// The arguments of `cb` are the tag id and name, in this order.
     ///
@@ -1185,6 +1325,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Updates files in the index and the working tree to match the content of
     /// the commit pointed at by HEAD.
     ///
@@ -1198,6 +1339,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Updates files in the working tree to match the content of the index.
     ///
     /// If the index is `None`, the repository's index will be used.
@@ -1209,6 +1351,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Updates files in the index and working tree to match the content of the
     /// tree pointed at by the treeish.
     pub fn checkout_tree(
@@ -1219,6 +1362,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Merges the given commit(s) into HEAD, writing the results into the
     /// working directory. Any changes are staged for commit and any conflicts
     /// are written to the index. Callers should inspect the repository's index
@@ -1236,6 +1380,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Merge two commits, producing an index that reflects the result of
     /// the merge. The index may be written as-is to the working directory or
     /// checked out. If the index is to be converted to a tree, the caller
@@ -1249,6 +1394,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Merge two trees, producing an index that reflects the result of
     /// the merge. The index may be written as-is to the working directory or
     /// checked out. If the index is to be converted to a tree, the caller
@@ -1263,12 +1409,14 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove all the metadata associated with an ongoing command like merge,
     /// revert, cherry-pick, etc. For example: `MERGE_HEAD`, `MERGE_MSG`, etc.
     pub fn cleanup_state(&self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Analyzes the given branch(es) and determines the opportunities for
     /// merging them into the HEAD of the repository.
     pub fn merge_analysis(
@@ -1278,6 +1426,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Analyzes the given branch(es) and determines the opportunities for
     /// merging them into a reference.
     pub fn merge_analysis_for_ref(
@@ -1288,6 +1437,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Initializes a rebase operation to rebase the changes in `branch`
     /// relative to `upstream` onto another branch. To begin the rebase process,
     /// call `next()`.
@@ -1301,6 +1451,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Opens an existing rebase that was previously started by either an
     /// invocation of `rebase()` or by another client.
     pub fn open_rebase(
@@ -1310,6 +1461,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add a note for an object
     ///
     /// The `notes_ref` argument is the canonical name of the reference to use,
@@ -1327,11 +1479,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the default notes reference for this repository
     pub fn note_default_ref(&self) -> Result<String, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new iterator for notes in this repository.
     ///
     /// The `notes_ref` argument is the canonical name of the reference to use,
@@ -1344,6 +1498,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Read the note for an object.
     ///
     /// The `notes_ref` argument is the canonical name of the reference to use,
@@ -1354,6 +1509,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove the note for an object.
     ///
     /// The `notes_ref` argument is the canonical name of the reference to use,
@@ -1370,11 +1526,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a revwalk that can be used to traverse the commit graph.
     pub fn revwalk(&self) -> Result<crate::Revwalk, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the blame for a single file.
     pub fn blame_file(
         &self,
@@ -1384,11 +1542,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find a merge base between two commits
     pub fn merge_base(&self, one: Oid, two: Oid) -> Result<Oid, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find a merge base given a list of commits
     ///
     /// This behaves similar to [`git merge-base`](https://git-scm.com/docs/git-merge-base#_discussion).
@@ -1426,21 +1586,25 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find a common merge base between all given a list of commits
     pub fn merge_base_octopus(&self, oids: &[Oid]) -> Result<Oid, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find all merge bases between two commits
     pub fn merge_bases(&self, one: Oid, two: Oid) -> Result<Vec<Oid>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find all merge bases given a list of commits
     pub fn merge_bases_many(&self, oids: &[Oid]) -> Result<Vec<Oid>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Merge two files as they exist in the index, using the given common ancestor
     /// as the baseline.
     pub fn merge_file_from_index(
@@ -1453,6 +1617,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Count the number of unique commits between two commit objects
     ///
     /// There is no need for branches containing the commits to have any
@@ -1463,6 +1628,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Determine if a commit is the descendant of another commit
     ///
     /// Note that a commit is not considered a descendant of itself, in contrast
@@ -1471,6 +1637,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Read the reflog for the given reference
     ///
     /// If there is no reflog file for the given reference yet, an empty reflog
@@ -1479,11 +1646,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Delete the reflog for the given reference
     pub fn reflog_delete(&self, name: &str) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Rename a reflog
     ///
     /// The reflog to be renamed is expected to already exist.
@@ -1491,16 +1660,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Check if the given reference has a reflog.
     pub fn reference_has_log(&self, name: &str) -> Result<bool, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Ensure that the given reference has a reflog.
     pub fn reference_ensure_log(&self, name: &str) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Describes a commit
     ///
     /// Performs a describe operation on the current commit and the worktree.
@@ -1510,6 +1682,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Directly run a diff on two blobs.
     ///
     /// Compared to a file, a blob lacks some contextual information. As such, the
@@ -1540,6 +1713,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff with the difference between two tree objects.
     ///
     /// This is equivalent to `git diff <old-tree> <new-tree>`
@@ -1557,6 +1731,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff between a tree and repository index.
     ///
     /// This is equivalent to `git diff --cached <treeish>` or if you pass
@@ -1579,6 +1754,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff between two index objects.
     ///
     /// The first index will be used for the "`old_file`" side of the delta, and
@@ -1592,6 +1768,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff between the repository index and the workdir directory.
     ///
     /// This matches the `git diff` command.  See the note below on
@@ -1613,6 +1790,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff between a tree and the working directory.
     ///
     /// The tree you provide will be used for the "`old_file`" side of the delta,
@@ -1639,6 +1817,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a diff between a tree and the working directory using index data
     /// to account for staged deletes, tracked files, etc.
     ///
@@ -1653,16 +1832,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a `PackBuilder`
     pub fn packbuilder<'cb>(&self) -> Result<crate::PackBuilder<'cb>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Save changes to the stash, optionally selecting paths via patterns.
     pub fn stash_save(&mut self, opts: Option<&mut crate::StashSaveOptions>) -> Result<Oid, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Apply a single stashed state from the stash list.
     pub fn stash_apply(
         &mut self,
@@ -1672,6 +1854,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Loop over all the stashed states and issue a callback for each one.
     ///
     /// Return `true` to continue iterating or `false` to stop.
@@ -1682,11 +1865,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove a single stashed state from the stash list.
     pub fn stash_drop(&mut self, index: usize) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Apply a single stashed state from the stash list and remove it from the list if successful.
     pub fn stash_pop(
         &mut self,
@@ -1696,6 +1881,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add ignore rules for a repository.
     ///
     /// The format of the rules is the same one of the .gitignore file.
@@ -1703,16 +1889,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Clear ignore rules that were explicitly added.
     pub fn clear_ignore_rules(&self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Test if the ignore rules apply to a given path.
     pub fn is_path_ignored<P: AsRef<Path>>(&self, path: P) -> Result<bool, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Perform a cherrypick
     pub fn cherrypick(
         &self,
@@ -1722,6 +1911,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create an index of uncommitted changes, representing the result of
     /// cherry-picking.
     pub fn cherrypick_commit(
@@ -1734,17 +1924,20 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find the remote name of a remote-tracking branch
     pub fn branch_remote_name(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Retrieves the name of the reference supporting the remote tracking branch,
     /// given the name of a local branch reference.
     pub fn branch_upstream_name(&self, refname: &str) -> Result<BString, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Retrieve the name of the upstream remote of a local branch.
     ///
     /// `refname` must be in the form `refs/heads/{branch_name}`
@@ -1752,6 +1945,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Retrieve the upstream merge of a local branch,
     /// configured in "branch.*.merge"
     ///
@@ -1760,6 +1954,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Apply a Diff to the given repo, making changes directly in the working directory, the index, or both.
     pub fn apply(
         &self,
@@ -1770,6 +1965,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Apply a Diff to the provided tree, and return the resulting Index.
     pub fn apply_to_tree(
         &self,
@@ -1780,6 +1976,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Reverts the given commit, producing changes in the index and working directory.
     pub fn revert(
         &self,
@@ -1789,6 +1986,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Reverts the given commit against the given "our" commit,
     /// producing an index that reflects the result of the revert.
     pub fn revert_commit(
@@ -1801,11 +1999,13 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Lists all the worktrees for the repository
     pub fn worktrees(&self) -> Result<Vec<BString>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Opens a worktree by name for the given repository
     ///
     /// This can open any worktree that the worktrees method returns.
@@ -1813,6 +2013,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new worktree for the repository
     pub fn worktree(
         &self,
@@ -1823,16 +2024,19 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new transaction
     pub fn transaction(&self) -> Result<crate::Transaction, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets this repository's mailmap.
     pub fn mailmap(&self) -> Result<crate::Mailmap, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     ///  If a merge is in progress, invoke 'callback' for each commit ID in the
     ///  `MERGE_HEAD` file.
     pub fn mergehead_foreach<C>(&mut self, callback: C) -> Result<(), Error>
@@ -1842,6 +2046,7 @@ impl Repository {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Invoke 'callback' for each entry in the given `FETCH_HEAD` file.
     ///
     /// `callback` will be called with with following arguments:
@@ -1858,13 +2063,16 @@ impl Repository {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Options which can be used to configure how a repository is initialized
 #[derive(Default)]
 pub struct RepositoryInitOptions {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl RepositoryInitOptions {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a default set of initialization options.
     ///
     /// By default this will set flags for creating all necessary directories
@@ -1873,6 +2081,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a bare repository with no working directory.
     ///
     /// Defaults to false.
@@ -1880,6 +2089,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Return an error if the repository path appears to already be a git
     /// repository.
     ///
@@ -1888,6 +2098,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Normally a '/.git/' will be appended to the repo path for non-bare repos
     /// (if it is not already there), but passing this flag prevents that
     /// behavior.
@@ -1897,6 +2108,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Make the repo path (and workdir path) as needed. The ".git" directory
     /// will always be created regardless of this flag.
     ///
@@ -1905,6 +2117,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Recursively make all components of the repo and workdir path as
     /// necessary.
     ///
@@ -1913,11 +2126,13 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set to one of the `RepositoryInit` constants, or a custom value.
     pub fn mode(&mut self, mode: crate::RepositoryInitMode) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Enable or disable using external templates.
     ///
     /// If enabled, then the `template_path` option will be queried first, then
@@ -1929,6 +2144,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The path to the working directory.
     ///
     /// If this is a relative path it will be evaluated relative to the repo
@@ -1938,12 +2154,14 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// If set, this will be used to initialize the "description" file in the
     /// repository instead of using the template content.
     pub fn description(&mut self, desc: &str) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// When the `external_template` option is set, this is the first location
     /// to check for the template directory.
     ///
@@ -1953,6 +2171,7 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The name of the head to point HEAD at.
     ///
     /// If not configured, this will be taken from your git configuration.
@@ -1962,12 +2181,14 @@ impl RepositoryInitOptions {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// If set, then after the rest of the repository initialization is
     /// completed an `origin` remote will be added pointing to this URL.
     pub fn origin_url(&mut self, url: &str) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the object format (hash algorithm) for the repository.
     ///
     /// The default is [`ObjectFormat::Sha1`].

@@ -1,34 +1,44 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
+#[cfg(feature = "unstable-todo")]
 use crate::Signature;
 
+#[cfg(feature = "unstable-todo")]
 /// Representation of a rebase
 pub struct Rebase {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Rebase {
+    #[cfg(feature = "unstable-todo")]
     /// Gets the count of rebase operations that are to be applied.
     #[allow(clippy::len_without_is_empty, reason = "mirror the git2 API")]
     pub fn len(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the original `HEAD` ref name for merge rebases.
     pub fn orig_head_name(&self) -> Result<Option<&str>, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the original HEAD id for merge rebases.
     pub fn orig_head_id(&self) -> Option<Oid> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     ///  Gets the rebase operation specified by the given index.
     pub fn nth(&mut self, n: usize) -> Option<RebaseOperation> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the index of the rebase operation that is currently being applied.
     /// If the first operation has not yet been applied (because you have called
     /// `init` but not yet `next`) then this returns None.
@@ -36,6 +46,7 @@ impl Rebase {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the index produced by the last operation, which is the result of
     /// `next()` and which will be committed by the next invocation of
     /// `commit()`. This is useful for resolving conflicts in an in-memory
@@ -47,6 +58,7 @@ impl Rebase {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Commits the current patch.  You must have resolved any conflicts that
     /// were introduced during the patch application from the `Rebase::next`
     /// invocation. To keep the author and message from the original commit leave
@@ -60,12 +72,14 @@ impl Rebase {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Aborts a rebase that is currently in progress, resetting the repository
     /// and working directory to their state before rebase began.
     pub fn abort(&mut self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Finishes a rebase that is currently in progress once all patches have
     /// been applied.
     pub fn finish(&mut self, signature: Option<&Signature>) -> Result<(), Error> {
@@ -73,6 +87,7 @@ impl Rebase {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Iterator for Rebase {
     type Item = Result<RebaseOperation, Error>;
 
@@ -86,6 +101,7 @@ impl Iterator for Rebase {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Rebase options
 ///
 /// Use to tell the rebase machinery how to operate.
@@ -94,12 +110,15 @@ pub struct RebaseOptions<'cb> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'cb>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb> RebaseOptions<'cb> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new default set of rebase options.
     pub fn new() -> Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Used by `Repository::rebase`, this will instruct other clients working on this
     /// rebase that you want a quiet rebase experience, which they may choose to
     /// provide in an application-specific manner.
@@ -107,6 +126,7 @@ impl<'cb> RebaseOptions<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Used by `Repository::rebase`, this will begin an in-memory rebase,
     /// which will allow callers to step through the rebase operations and
     /// commit the rebased changes, but will not rewind HEAD or update the
@@ -116,6 +136,7 @@ impl<'cb> RebaseOptions<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Used by `finish()`, this is the name of the notes reference
     /// used to rewrite notes for rebased commits when finishing the rebase;
     /// if unset, the contents of the configuration option `notes.rewriteRef`
@@ -126,11 +147,13 @@ impl<'cb> RebaseOptions<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Options to control how trees are merged during `next()`.
     pub fn merge_options(&mut self, opts: crate::MergeOptions) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Options to control how files are written during `Repository::rebase`,
     /// `next()` and `abort()`. Note that a minimum strategy of
     /// `GIT_CHECKOUT_SAFE` is defaulted in `init` and `next`, and a minimum
@@ -141,6 +164,7 @@ impl<'cb> RebaseOptions<'cb> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A rebase operation
 ///
 /// Describes a single instruction/operation to be performed during the
@@ -172,6 +196,7 @@ pub enum RebaseOperationType {
     Exec,
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A rebase operation
 ///
 /// Describes a single instruction/operation to be performed during the
@@ -181,18 +206,22 @@ pub struct RebaseOperation {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl RebaseOperation {
+    #[cfg(feature = "unstable-todo")]
     /// The type of rebase operation
     pub fn kind(&self) -> Option<RebaseOperationType> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The commit ID being cherry-picked. This will be populated for all
     /// operations except those of type `GIT_REBASE_OPERATION_EXEC`.
     pub fn id(&self) -> Oid {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     ///The executable the user has requested be run.  This will only
     /// be populated for operations of type `RebaseOperationType::Exec`
     pub fn exec(&self) -> Result<Option<&str>, Error> {

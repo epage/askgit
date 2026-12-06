@@ -1,15 +1,19 @@
+#[cfg(feature = "unstable-todo")]
 /// Options to specify when reverting
 #[derive(Default)]
 pub struct RevertOptions<'cb> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'cb>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'cb> RevertOptions<'cb> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a default set of revert options
     pub fn new() -> Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the mainline value
     ///
     /// For merge commits, the "mainline" is treated as the parent.
@@ -17,11 +21,13 @@ impl<'cb> RevertOptions<'cb> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the checkout builder
     pub fn checkout_builder(&mut self, cb: crate::build::CheckoutBuilder<'cb>) -> &mut Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the merge options
     pub fn merge_opts(&mut self, merge_opts: crate::MergeOptions) -> &mut Self {
         todo!()

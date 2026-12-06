@@ -1,7 +1,11 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
+#[cfg(feature = "unstable-todo")]
 use std::path::Path;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to represent a git [index][1]
 ///
 /// [1]: http://git-scm.com/book/en/Git-Internals-Git-Objects
@@ -9,7 +13,9 @@ pub struct Index {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Index {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new in-memory index with a specific object format.
     ///
     /// This index object cannot be read/written to the filesystem, but may be
@@ -18,6 +24,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Opens a Git index with a specific object format.
     ///
     /// Since there is no ODB or working directory behind this index, any Index
@@ -29,6 +36,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get index on-disk version.
     ///
     /// Valid return values are 2, 3, or 4.  If 3 is returned, an index
@@ -38,6 +46,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set index on-disk version.
     ///
     /// Valid values are 2, 3, or 4.  If 2 is given, `git_index_write` may
@@ -47,6 +56,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add or update an index entry from an in-memory struct
     ///
     /// If a previous index entry exists that has the same path and stage as the
@@ -56,6 +66,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add or update an index entry from a buffer in memory
     ///
     /// This method will create a blob in the repository that owns the index and
@@ -77,6 +88,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add or update an index entry from a file on disk
     ///
     /// The file path must be relative to the repository's working folder and
@@ -94,6 +106,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add or update index entries matching files in the working directory.
     ///
     /// This method will fail in bare index instances.
@@ -153,6 +166,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Clear the contents (all the entries) of an index object.
     ///
     /// This clears the index object in memory; changes must be explicitly
@@ -161,36 +175,43 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the count of entries currently in the index
     pub fn len(&self) -> usize {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Return `true` is there is no entry in the index
     pub fn is_empty(&self) -> bool {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get one of the entries in the index by its position.
     pub fn get(&self, n: usize) -> Option<IndexEntry> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get an iterator over the entries in this index.
     pub fn iter(&self) -> IndexEntries {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get an iterator over the index entries that have conflicts
     pub fn conflicts(&self) -> Result<IndexConflicts, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get one of the entries in the index by its path.
     pub fn get_path(&self, path: &Path, stage: i32) -> Option<IndexEntry> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Does this index have conflicts?
     ///
     /// Returns `true` if the index contains conflicts, `false` if it does not.
@@ -198,11 +219,13 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the index entries that represent a conflict of a single file.
     pub fn conflict_get(&self, path: &Path) -> Result<IndexConflict, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the full path to the index file on disk.
     ///
     /// Returns `None` if this is an in-memory index.
@@ -210,6 +233,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Update the contents of an existing index object in memory by reading
     /// from the hard disk.
     ///
@@ -225,6 +249,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Read a tree into the index file with stats
     ///
     /// The current index contents will be replaced by the specified tree.
@@ -232,11 +257,13 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove an entry from the index
     pub fn remove(&mut self, path: &Path, stage: i32) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove an index entry corresponding to a file on disk.
     ///
     /// The file path must be relative to the repository's working folder. It
@@ -249,16 +276,19 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove all entries from the index under a given directory.
     pub fn remove_dir(&mut self, path: &Path, stage: i32) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Removes the index entries that represent a conflict of a single file.
     pub fn conflict_remove(&mut self, path: &Path) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove all matching index entries.
     ///
     /// If you provide a callback function, it will be invoked on each matching
@@ -276,6 +306,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Update all index entries to match the working directory
     ///
     /// This method will fail in bare index instances.
@@ -301,12 +332,14 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Write an existing index object from memory back to disk using an atomic
     /// file lock.
     pub fn write(&mut self) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Write the index as a tree.
     ///
     /// This method will scan the index and write a representation of its
@@ -322,6 +355,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Write the index as a tree to the given repository
     ///
     /// This is the same as `write_tree` except that the destination repository
@@ -330,6 +364,7 @@ impl Index {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Find the first position of any entries matching a prefix.
     ///
     /// To find the first position of a path inside a given folder, suffix the prefix with a '/'.
@@ -338,11 +373,13 @@ impl Index {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// An iterator over the entries in an index
 pub struct IndexEntries {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Iterator for IndexEntries {
     type Item = IndexEntry;
 
@@ -351,11 +388,13 @@ impl Iterator for IndexEntries {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// An iterator over the conflicting entries in an index
 pub struct IndexConflicts {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Iterator for IndexConflicts {
     type Item = Result<IndexConflict, Error>;
 
@@ -364,6 +403,7 @@ impl Iterator for IndexConflicts {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to represent the information returned when a conflict is detected in an index entry
 pub struct IndexConflict {
     /// The ancestor index entry of the two conflicting index entries
@@ -376,6 +416,7 @@ pub struct IndexConflict {
     pub their: Option<IndexEntry>,
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A callback function to filter index matches.
 ///
 /// Used by `Index::{add_all,remove_all,update_all}`.  The first argument is the
@@ -383,6 +424,7 @@ pub struct IndexConflict {
 /// the operation on the item, > 0 to skip the item, and < 0 to abort the scan.
 pub type IndexMatchedPath<'a> = dyn FnMut(&Path, &crate::BStr) -> i32 + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to represent an entry or a file inside of an index.
 ///
 /// All fields of an entry are public for modification and inspection. This is

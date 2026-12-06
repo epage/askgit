@@ -1,6 +1,9 @@
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use crate::Oid;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure to contain the callbacks which are invoked when a repository is
 /// being updated or downloaded.
 ///
@@ -11,12 +14,15 @@ pub struct RemoteCallbacks<'a> {
     _private: std::marker::PhantomData<Box<dyn FnMut() + 'a>>,
 }
 
+#[cfg(feature = "unstable-todo")]
 impl<'a> RemoteCallbacks<'a> {
+    #[cfg(feature = "unstable-todo")]
     /// Creates a new set of empty callbacks
     pub fn new() -> Self {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The callback through which to fetch credentials if required.
     ///
     /// # Example
@@ -45,6 +51,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The callback through which progress is monitored.
     pub fn transfer_progress<F>(&mut self, cb: F) -> &mut Self
     where
@@ -53,6 +60,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Textual progress from the remote.
     ///
     /// Text sent over the progress side-band will be passed to this function
@@ -64,6 +72,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Each time a reference is updated locally, the callback will be called
     /// with information about it.
     pub fn update_tips<F>(&mut self, cb: F) -> &mut Self
@@ -73,6 +82,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// If certificate verification fails, then this callback will be invoked to
     /// let the caller make the final decision of whether to allow the
     /// connection to proceed.
@@ -83,6 +93,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set a callback to get invoked for each updated reference on a push.
     ///
     /// The first argument to the callback is the name of the reference and the
@@ -95,6 +106,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The callback through which progress of push transfer is monitored
     ///
     /// Parameters:
@@ -108,6 +120,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Function to call with progress information during pack building.
     ///
     /// Be aware that this is called inline with pack building operations,
@@ -124,6 +137,7 @@ impl<'a> RemoteCallbacks<'a> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// The callback is called once between the negotiation step and the upload.
     ///
     /// The argument to the callback is a slice containing the updates which
@@ -138,6 +152,7 @@ impl<'a> RemoteCallbacks<'a> {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// Callback used to acquire credentials for when a remote is fetched.
 ///
 /// * `url` - the resource for which the credentials are required.
@@ -147,14 +162,17 @@ impl<'a> RemoteCallbacks<'a> {
 pub type Credentials<'a> =
     dyn FnMut(&str, Option<&str>, crate::CredentialType) -> Result<crate::Cred, Error> + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// Callback for receiving messages delivered by the transport.
 ///
 /// The return value indicates whether the network operation should continue.
 pub type TransportMessage<'a> = dyn FnMut(&crate::BStr) -> bool + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// Callback for whenever a reference is updated locally.
 pub type UpdateTips<'a> = dyn FnMut(&str, Oid, Oid) -> bool + 'a;
 
+#[cfg(feature = "unstable-todo")]
 /// The return value for the [`RemoteCallbacks::certificate_check`] callback.
 pub enum CertificateCheckStatus {
     /// Indicates that the certificate should be accepted.

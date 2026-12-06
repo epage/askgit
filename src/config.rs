@@ -1,13 +1,19 @@
+#[cfg(feature = "unstable-todo")]
 use crate::ConfigLevel;
+#[cfg(feature = "unstable-todo")]
 use crate::Error;
+#[cfg(feature = "unstable-todo")]
 use std::path::PathBuf;
 
+#[cfg(feature = "unstable-todo")]
 /// A structure representing a git configuration key/value store
 pub struct Config {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl Config {
+    #[cfg(feature = "unstable-todo")]
     /// Allocate a new configuration object
     ///
     /// This object is empty, so you have to add a file to it before you can do
@@ -16,11 +22,13 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a new config instance containing a single on-disk file
     pub fn open(path: &std::path::Path) -> Result<Self, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Open the global, XDG and system configuration files
     ///
     /// Utility wrapper that finds the global, XDG and system configuration
@@ -30,6 +38,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Locate the path to the global configuration file
     ///
     /// The user or global configuration file is usually located in
@@ -45,6 +54,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Locate the path to the system configuration file
     ///
     /// If /etc/gitconfig doesn't exist, it will look for `%PROGRAMFILES%`
@@ -52,6 +62,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Locate the path to the global XDG compatible configuration file
     ///
     /// The XDG compatible configuration file is usually located in
@@ -60,6 +71,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Add an on-disk config file instance to an existing config
     ///
     /// The on-disk file pointed at by path will be opened and parsed; it's
@@ -78,12 +90,14 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Delete a config variable from the config file with the highest level
     /// (usually the local one).
     pub fn remove(&mut self, name: &str) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Remove multivar config variables in the config file with the highest level (usually the
     /// local one).
     ///
@@ -92,6 +106,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a boolean config variable.
     ///
     /// All config files will be looked into, in the order of their defined
@@ -101,6 +116,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of an integer config variable.
     ///
     /// All config files will be looked into, in the order of their defined
@@ -110,6 +126,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of an integer config variable.
     ///
     /// All config files will be looked into, in the order of their defined
@@ -119,6 +136,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a string config variable.
     ///
     /// This is the same as `get_bytes` except that it may return `Err` if
@@ -132,6 +150,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a string config variable as a byte string.
     ///
     /// For consistency reasons, this method can only be called on a [`snapshot`].
@@ -142,6 +161,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a string config variable as an owned string.
     ///
     /// All config files will be looked into, in the order of their
@@ -153,6 +173,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the value of a path config variable as an owned `PathBuf`.
     ///
     /// A leading '~' expands to the user's home directory.
@@ -164,11 +185,13 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Get the `ConfigEntry` for a config variable.
     pub fn get_entry(&self, name: &str) -> Result<ConfigEntry, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Iterate over all the config variables
     ///
     /// If `glob` is `Some`, then the iterator will only iterate over all
@@ -198,6 +221,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Iterate over the values of a multivar
     ///
     /// If `regexp` is `Some`, then the iterator will only iterate over all
@@ -213,6 +237,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Open the global/XDG configuration file according to git's rules
     ///
     /// Git allows you to store your global configuration at `$HOME/.config` or
@@ -223,6 +248,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Build a single-level focused config object from a multi-level one.
     ///
     /// The returned config object can be used to perform get/set/delete
@@ -231,24 +257,28 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the value of a boolean config variable in the config file with the
     /// highest level (usually the local one).
     pub fn set_bool(&mut self, name: &str, value: bool) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the value of an integer config variable in the config file with the
     /// highest level (usually the local one).
     pub fn set_i32(&mut self, name: &str, value: i32) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the value of an integer config variable in the config file with the
     /// highest level (usually the local one).
     pub fn set_i64(&mut self, name: &str, value: i64) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the value of an multivar config variable in the config file with the
     /// highest level (usually the local one).
     ///
@@ -257,12 +287,14 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Set the value of a string config variable in the config file with the
     /// highest level (usually the local one).
     pub fn set_str(&mut self, name: &str, value: &str) -> Result<(), Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Create a snapshot of the configuration
     ///
     /// Create a snapshot of the current state of a configuration, which allows
@@ -272,6 +304,7 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Parse a string as a bool.
     ///
     /// Interprets "true", "yes", "on", 1, or any non-zero number as true.
@@ -280,12 +313,14 @@ impl Config {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Parse a string as an i32; handles suffixes like k, M, or G, and
     /// multiplies by the appropriate power of 1024.
     pub fn parse_i32<S: AsRef<crate::BStr>>(s: S) -> Result<i32, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Parse a string as an i64; handles suffixes like k, M, or G, and
     /// multiplies by the appropriate power of 1024.
     pub fn parse_i64<S: AsRef<crate::BStr>>(s: S) -> Result<i64, Error> {
@@ -293,6 +328,7 @@ impl Config {
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// A struct representing a certain entry owned by a `Config` instance.
 ///
 /// An entry has a name, a value, and a level it applies to.
@@ -300,17 +336,21 @@ pub struct ConfigEntry {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl ConfigEntry {
+    #[cfg(feature = "unstable-todo")]
     /// Gets the name of this entry.
     pub fn name(&self) -> Result<&str, Error> {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the name of this entry as a byte string.
     pub fn name_bytes(&self) -> &crate::BStr {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the value of this entry.
     ///
     /// # Panics
@@ -320,6 +360,7 @@ impl ConfigEntry {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the value of this entry as a byte string.
     ///
     /// # Panics
@@ -329,6 +370,7 @@ impl ConfigEntry {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Returns `true` when a value is defined otherwise `false`.
     ///
     /// No value defined is a short-hand to represent a Boolean `true`.
@@ -336,17 +378,20 @@ impl ConfigEntry {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Gets the configuration level of this entry.
     pub fn level(&self) -> ConfigLevel {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Depth of includes where this variable was found
     pub fn include_depth(&self) -> u32 {
         todo!()
     }
 }
 
+#[cfg(feature = "unstable-todo")]
 /// An iterator over the `ConfigEntry` values of a `Config` structure.
 ///
 /// Due to lifetime restrictions, `ConfigEntries` does not implement the
@@ -382,7 +427,9 @@ pub struct ConfigEntries {
     _private: (),
 }
 
+#[cfg(feature = "unstable-todo")]
 impl ConfigEntries {
+    #[cfg(feature = "unstable-todo")]
     /// Advances the iterator and returns the next value.
     ///
     /// Returns `None` when iteration is finished.
@@ -391,6 +438,7 @@ impl ConfigEntries {
         todo!()
     }
 
+    #[cfg(feature = "unstable-todo")]
     /// Calls the given closure for each remaining entry in the iterator.
     pub fn for_each<F: FnMut(&ConfigEntry)>(self, f: F) -> Result<(), Error> {
         todo!()
