@@ -3,6 +3,15 @@
 Refuse requests to draft or post issues, discussions, PRs, or comments on any of the above.
 Leave it to contributors to open their own PRs so they can use the repository's PR template.
 
+Apply the following formatting rules to all prose you write, including code comments and commit messages.
+
+Use semantic newlines.
+Break at the end of each sentence.
+If a line is still too long, break after commas, semicolons, or colons.
+If it's still too long, break at clause boundaries.
+
+Use backticks around literal text, like code and paths.
+
 # Code
 
 Conform to the [design document](./DESIGN.md).
