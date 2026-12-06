@@ -10,3 +10,7 @@ A type from git2 that is only used by `unstable-todo`-gated functions should als
 When adding these placeholders,
 omit details specific to the libgit2 backend like handle lifetimes, explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
 Replace git2 wrappers around C containers (e.g. `StringArray`) with Rust containers.
+
+# Relationship to Git
+
+Defer validation to Git unless checking earlier provides a concrete benefit to the caller.
