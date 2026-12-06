@@ -15,6 +15,9 @@ Do not add any documentation or refactor any code unless asked.
 After completing that task,
 suggest documentation improvements or refactors when you can identify a concrete benefit.
 
+When the implementation goes beyond the straightforward approach a reader would expect,
+add an inline comment explaining why the extra logic is needed.
+
 After making a change,
 suggest any adjustments needed to bring the commit structure in line with
 [epage's PR style guide](https://raw.githubusercontent.com/epage/epage.github.io/refs/heads/source/blog/dev/pr-style.md).
