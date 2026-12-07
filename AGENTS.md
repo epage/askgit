@@ -18,6 +18,10 @@ Conform to the [design document](./DESIGN.md).
 As you write or modify Rust code, apply the complete [checklist in epage's Rust style guide](https://epage.github.io/dev/rust-style/#checklist).
 `DESIGN.md` takes precedence over the checklist.
 
+When a function is generic only to accept different input types,
+limit its body to converting the generic arguments and calling a private, non-generic helper that immediately follows the generic function.
+This keeps the implementation shared across monomorphizations.
+
 When given a small, concrete task, do it directly.
 Preserve existing documentation and update it where the change makes it inaccurate.
 Do not add any documentation or refactor any code unless asked.
