@@ -30,6 +30,7 @@ add an inline comment explaining why the extra logic is needed.
 After making a change,
 suggest any adjustments needed to bring the commit structure in line with
 [epage's PR style guide](https://raw.githubusercontent.com/epage/epage.github.io/refs/heads/source/blog/dev/pr-style.md).
+When committing on behalf of the user, structure the commits according to the PR style guide.
 
 # Feedback
 
