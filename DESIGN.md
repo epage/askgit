@@ -6,15 +6,16 @@ The intended properties of this project and their motivations.
 
 The API structure should mirror `git2`'s where possible.
 To make this easier to track, the filesystem orgaization of the API should mirror `git2`.
-Aim for the modern parts of `git2`, including ignoring deprecated items and items with an `_ext` variant, dropping the `_ext` from the names.
+The API mirrors the modern parts of `git2` and omits deprecated items.
+Where an item has an `_ext` variant, that variant should take the original name.
 
-Where askgit does not yet have a function to match `git2`'s,
-a `#[cfg(feature = "unstable-todo")]` gated function should be added with `todo!()` in the body.
+A function intended to mirror `git2` may start as a placeholder.
+Each placeholder should be gated by `#[cfg(feature = "unstable-todo")]` and have a `todo!()` body.
 A type from `git2` that is only used by `unstable-todo`-gated functions should also be gated by that feature.
-When adding these placeholders,
-omit details specific to the `git2` backend like handle lifetimes, explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
-Replace `git2` wrappers around C containers (e.g. `StringArray`) with Rust containers.
+Placeholders should omit details specific to the `git2` backend like handle lifetimes,
+explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
+Rust containers should replace `git2` wrappers around C containers (e.g. `StringArray`).
 
 ## Relationship to `git`
 
-Defer validation to `git` unless checking earlier provides a concrete benefit to the caller.
+Validation should be deferred to `git` unless checking earlier provides a concrete benefit to the caller.
