@@ -1,4 +1,8 @@
-# Relationship to git2
+# Design
+
+The intended properties of this project and their motivations.
+
+## Relationship to git2
 
 The API structure should mirror git2's where possible.
 To make this easier to track, the filesystem orgaization of the API should mirror git2.
@@ -11,6 +15,6 @@ When adding these placeholders,
 omit details specific to the libgit2 backend like handle lifetimes, explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
 Replace git2 wrappers around C containers (e.g. `StringArray`) with Rust containers.
 
-# Relationship to Git
+## Relationship to Git
 
 Defer validation to Git unless checking earlier provides a concrete benefit to the caller.
