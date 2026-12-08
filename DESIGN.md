@@ -16,6 +16,12 @@ Placeholders should omit details specific to the `git2` backend like handle life
 explicit trait impls (`Drop`, `Debug`, etc), and C bindings.
 Rust containers should replace `git2` wrappers around C containers (e.g. `StringArray`).
 
+Each non-placeholder function that mirrors a `git2` function should have differential tests.
+Each test should compare the outcome against `git2` under the same starting conditions.
+Intentional differences in behavior should be explicit in the assertions.
+Where practical, each test should also include a snapshot of the observable behavior.
+Repo fixtures should be initialized with `git`.
+
 ## Relationship to `git`
 
 Validation should be deferred to `git` unless checking earlier provides a concrete benefit to the caller.
