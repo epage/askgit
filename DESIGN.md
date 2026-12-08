@@ -7,7 +7,7 @@ The intended properties of this project and their motivations.
 The API structure should mirror `git2`'s where possible.
 To make this easier to track, the filesystem organization of the API should mirror `git2`.
 The API mirrors the modern parts of `git2` and omits deprecated items.
-Where an item has an `_ext` variant, that variant should take the original name.
+Where an item is superseded by an `_ext` variant, that variant should take the original name.
 
 A function intended to mirror `git2` may start as a placeholder.
 Each placeholder should be gated by `#[cfg(feature = "unstable-todo")]` and have a `todo!()` body.
